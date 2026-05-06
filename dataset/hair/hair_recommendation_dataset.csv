@@ -1,0 +1,1001 @@
+remedy_code,main_concern,age_group,natural_hair_type,wash_frequency,oil_usage,previous_treatment,ingredients,recommended_remedy,preparation,usage_duration,times_per_week
+103,Hair Fall,Above 50,Curly,Twice a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,26-35,Fine,Daily,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,18-25,Straight,Alternate days,No,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,36-50,Wavy,Daily,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+103,Hair Fall,36-50,Fine,Twice a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+202,Dandruff / Itchy Scalp,Above 50,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+503,Hair Thinning,Above 50,Wavy,Alternate days,Sometimes,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,36-50,Straight,Daily,Sometimes,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+501,Hair Thinning,36-50,Straight,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,Above 50,Curly,Alternate days,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,36-50,Thick / Coarse,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+201,Dandruff / Itchy Scalp,36-50,Fine,Once a week,No,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,Below 18,Fine,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+502,Hair Thinning,26-35,Thick / Coarse,Once a week,No,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,36-50,Curly,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+102,Hair Fall,18-25,Curly,Twice a week,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+401,Oily Scalp,26-35,Thick / Coarse,Alternate days,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Alternate days,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+202,Dandruff / Itchy Scalp,Below 18,Fine,Once a week,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,Below 18,Straight,Alternate days,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Wavy,Once a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,26-35,Thick / Coarse,Daily,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,Below 18,Fine,Twice a week,No,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+202,Dandruff / Itchy Scalp,26-35,Fine,Once a week,Yes (regularly),Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,Below 18,Thick / Coarse,Daily,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,Below 18,Wavy,Alternate days,Yes (regularly),Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,Above 50,Curly,Once a week,Sometimes,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+202,Dandruff / Itchy Scalp,26-35,Wavy,Daily,No,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,36-50,Thick / Coarse,Once a week,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+202,Dandruff / Itchy Scalp,36-50,Wavy,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+102,Hair Fall,Above 50,Thick / Coarse,Daily,Sometimes,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Curly,Alternate days,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+502,Hair Thinning,18-25,Wavy,Twice a week,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+303,Dry & Frizzy Hair,36-50,Curly,Daily,Sometimes,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+101,Hair Fall,Below 18,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+102,Hair Fall,36-50,Thick / Coarse,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+101,Hair Fall,Below 18,Wavy,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+101,Hair Fall,18-25,Thick / Coarse,Once a week,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+501,Hair Thinning,Below 18,Curly,Daily,No,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+302,Dry & Frizzy Hair,18-25,Straight,Alternate days,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,26-35,Thick / Coarse,Once a week,No,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,Below 18,Wavy,Once a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+101,Hair Fall,18-25,Straight,Alternate days,Yes (regularly),Hair coloring / bleaching,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+402,Oily Scalp,Below 18,Fine,Twice a week,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,Above 50,Straight,Twice a week,Sometimes,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Straight,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+101,Hair Fall,36-50,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+402,Oily Scalp,18-25,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,Above 50,Thick / Coarse,Once a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+303,Dry & Frizzy Hair,Below 18,Straight,Once a week,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,36-50,Straight,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+101,Hair Fall,36-50,Wavy,Daily,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+301,Dry & Frizzy Hair,Below 18,Thick / Coarse,Twice a week,Sometimes,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,18-25,Curly,Daily,No,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,26-35,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,18-25,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,Above 50,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+202,Dandruff / Itchy Scalp,26-35,Straight,Daily,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,26-35,Curly,Alternate days,No,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,18-25,Straight,Once a week,No,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+302,Dry & Frizzy Hair,Above 50,Thick / Coarse,Once a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,Above 50,Straight,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+502,Hair Thinning,26-35,Straight,Daily,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+303,Dry & Frizzy Hair,26-35,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+303,Dry & Frizzy Hair,18-25,Fine,Once a week,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,18-25,Fine,Daily,Sometimes,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,Below 18,Fine,Daily,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+402,Oily Scalp,Below 18,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,18-25,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,Below 18,Straight,Twice a week,Sometimes,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,26-35,Thick / Coarse,Twice a week,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+302,Dry & Frizzy Hair,Above 50,Thick / Coarse,Once a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,18-25,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,26-35,Curly,Twice a week,Sometimes,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+102,Hair Fall,36-50,Thick / Coarse,Daily,Sometimes,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,Below 18,Fine,Alternate days,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Wavy,Daily,Yes (regularly),Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+502,Hair Thinning,18-25,Straight,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+301,Dry & Frizzy Hair,36-50,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+103,Hair Fall,Below 18,Wavy,Twice a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,Below 18,Straight,Alternate days,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+202,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,26-35,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,Above 50,Thick / Coarse,Twice a week,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,26-35,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,Above 50,Fine,Once a week,Sometimes,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+401,Oily Scalp,Below 18,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,26-35,Wavy,Alternate days,Sometimes,No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+503,Hair Thinning,Below 18,Wavy,Once a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+503,Hair Thinning,26-35,Wavy,Twice a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+402,Oily Scalp,Below 18,Wavy,Twice a week,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,18-25,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,26-35,Fine,Daily,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,18-25,Thick / Coarse,Once a week,Sometimes,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+502,Hair Thinning,36-50,Curly,Once a week,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,26-35,Thick / Coarse,Daily,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+201,Dandruff / Itchy Scalp,18-25,Fine,Daily,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+103,Hair Fall,36-50,Curly,Alternate days,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,18-25,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,18-25,Straight,Alternate days,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+202,Dandruff / Itchy Scalp,18-25,Straight,Once a week,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Fine,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Once a week,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Fine,Daily,No,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,Below 18,Straight,Daily,Yes (regularly),No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Straight,Daily,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,36-50,Wavy,Twice a week,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,36-50,Curly,Twice a week,Yes (regularly),No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+401,Oily Scalp,18-25,Wavy,Daily,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,18-25,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,26-35,Wavy,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,18-25,Straight,Alternate days,No,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+402,Oily Scalp,18-25,Straight,Daily,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+102,Hair Fall,Below 18,Wavy,Twice a week,Sometimes,No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+401,Oily Scalp,36-50,Straight,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+503,Hair Thinning,26-35,Curly,Alternate days,Sometimes,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,18-25,Thick / Coarse,Once a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+201,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Once a week,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+501,Hair Thinning,Below 18,Wavy,Daily,Sometimes,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,18-25,Fine,Twice a week,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+401,Oily Scalp,26-35,Fine,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,18-25,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+202,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Twice a week,No,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,Below 18,Wavy,Daily,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,Below 18,Straight,Daily,Yes (regularly),No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,18-25,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Alternate days,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,36-50,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,26-35,Curly,Once a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,Below 18,Fine,Twice a week,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,36-50,Fine,Once a week,No,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,18-25,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,Below 18,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+403,Oily Scalp,26-35,Straight,Once a week,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+202,Dandruff / Itchy Scalp,26-35,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,Above 50,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+201,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Once a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,36-50,Straight,Alternate days,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+101,Hair Fall,18-25,Thick / Coarse,Once a week,Yes (regularly),Hair coloring / bleaching,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+302,Dry & Frizzy Hair,26-35,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+503,Hair Thinning,Above 50,Fine,Daily,Sometimes,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+302,Dry & Frizzy Hair,Above 50,Wavy,Once a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,Above 50,Fine,Daily,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Alternate days,Yes (regularly),Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,Above 50,Wavy,Twice a week,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+403,Oily Scalp,26-35,Thick / Coarse,Alternate days,No,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,Above 50,Curly,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,36-50,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,18-25,Thick / Coarse,Once a week,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,Above 50,Wavy,Alternate days,Sometimes,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+202,Dandruff / Itchy Scalp,36-50,Curly,Alternate days,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+302,Dry & Frizzy Hair,26-35,Wavy,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,Below 18,Wavy,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+301,Dry & Frizzy Hair,18-25,Curly,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+102,Hair Fall,18-25,Curly,Daily,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+501,Hair Thinning,26-35,Fine,Daily,Sometimes,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,Below 18,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,Above 50,Fine,Alternate days,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,Below 18,Wavy,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,26-35,Wavy,Daily,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+402,Oily Scalp,26-35,Curly,Twice a week,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,18-25,Thick / Coarse,Daily,No,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,26-35,Fine,Daily,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+102,Hair Fall,26-35,Straight,Alternate days,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+402,Oily Scalp,Below 18,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Fine,Once a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,18-25,Curly,Daily,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+403,Oily Scalp,26-35,Curly,Daily,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,36-50,Fine,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+102,Hair Fall,Below 18,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+203,Dandruff / Itchy Scalp,36-50,Straight,Daily,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+303,Dry & Frizzy Hair,26-35,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,26-35,Wavy,Once a week,No,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,Above 50,Curly,Alternate days,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+301,Dry & Frizzy Hair,36-50,Straight,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+403,Oily Scalp,Below 18,Thick / Coarse,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,Above 50,Fine,Alternate days,Sometimes,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,26-35,Fine,Once a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,18-25,Thick / Coarse,Daily,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+403,Oily Scalp,36-50,Straight,Daily,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,36-50,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+102,Hair Fall,Above 50,Wavy,Twice a week,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,36-50,Straight,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,36-50,Wavy,Once a week,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,18-25,Fine,Twice a week,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,18-25,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+301,Dry & Frizzy Hair,Below 18,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+202,Dandruff / Itchy Scalp,26-35,Curly,Alternate days,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+202,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+303,Dry & Frizzy Hair,Above 50,Wavy,Daily,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+102,Hair Fall,26-35,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,Above 50,Thick / Coarse,Alternate days,No,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+303,Dry & Frizzy Hair,26-35,Straight,Twice a week,Yes (regularly),No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,36-50,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,18-25,Thick / Coarse,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+201,Dandruff / Itchy Scalp,18-25,Fine,Once a week,Sometimes,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+503,Hair Thinning,26-35,Curly,Twice a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+503,Hair Thinning,Above 50,Wavy,Once a week,No,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+201,Dandruff / Itchy Scalp,26-35,Straight,Twice a week,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,Above 50,Thick / Coarse,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Wavy,Daily,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+403,Oily Scalp,Above 50,Fine,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+303,Dry & Frizzy Hair,26-35,Thick / Coarse,Once a week,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+101,Hair Fall,26-35,Thick / Coarse,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+301,Dry & Frizzy Hair,Below 18,Wavy,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+102,Hair Fall,18-25,Wavy,Daily,No,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,26-35,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,Below 18,Fine,Daily,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,36-50,Wavy,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Curly,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+503,Hair Thinning,26-35,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,Above 50,Straight,Daily,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+203,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,18-25,Thick / Coarse,Daily,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,26-35,Thick / Coarse,Alternate days,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+301,Dry & Frizzy Hair,18-25,Curly,Alternate days,No,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+502,Hair Thinning,18-25,Fine,Daily,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,18-25,Thick / Coarse,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,Below 18,Straight,Daily,Yes (regularly),No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+303,Dry & Frizzy Hair,18-25,Wavy,Daily,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+102,Hair Fall,26-35,Wavy,Twice a week,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+501,Hair Thinning,36-50,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,Below 18,Fine,Once a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,Above 50,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+502,Hair Thinning,36-50,Curly,Once a week,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,18-25,Thick / Coarse,Twice a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+503,Hair Thinning,26-35,Curly,Twice a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+401,Oily Scalp,Below 18,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,Above 50,Thick / Coarse,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+402,Oily Scalp,18-25,Straight,Twice a week,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,Above 50,Fine,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,Above 50,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+503,Hair Thinning,Below 18,Straight,Once a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,36-50,Fine,Twice a week,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,36-50,Straight,Daily,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,18-25,Curly,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+103,Hair Fall,Below 18,Straight,Alternate days,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,Below 18,Curly,Twice a week,Yes (regularly),No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+401,Oily Scalp,26-35,Fine,Daily,No,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,18-25,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,18-25,Straight,Twice a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+402,Oily Scalp,26-35,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+401,Oily Scalp,Below 18,Fine,Once a week,No,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+201,Dandruff / Itchy Scalp,18-25,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+203,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Alternate days,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,18-25,Fine,Once a week,Sometimes,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Alternate days,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+202,Dandruff / Itchy Scalp,18-25,Fine,Twice a week,No,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+303,Dry & Frizzy Hair,Below 18,Fine,Once a week,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+303,Dry & Frizzy Hair,18-25,Curly,Alternate days,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+302,Dry & Frizzy Hair,18-25,Curly,Alternate days,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Straight,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,26-35,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+402,Oily Scalp,Below 18,Thick / Coarse,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,Below 18,Thick / Coarse,Twice a week,Yes (regularly),No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,26-35,Straight,Daily,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,Above 50,Straight,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,18-25,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,18-25,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+103,Hair Fall,Below 18,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+102,Hair Fall,18-25,Curly,Once a week,Sometimes,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+202,Dandruff / Itchy Scalp,18-25,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,Above 50,Curly,Once a week,No,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+402,Oily Scalp,Above 50,Thick / Coarse,Once a week,Sometimes,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+303,Dry & Frizzy Hair,26-35,Thick / Coarse,Alternate days,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+401,Oily Scalp,26-35,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+103,Hair Fall,26-35,Fine,Twice a week,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,18-25,Straight,Once a week,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+202,Dandruff / Itchy Scalp,36-50,Straight,Twice a week,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+501,Hair Thinning,Above 50,Wavy,Alternate days,No,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,Above 50,Curly,Daily,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+302,Dry & Frizzy Hair,26-35,Curly,Once a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+502,Hair Thinning,18-25,Curly,Alternate days,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,36-50,Fine,Alternate days,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,Below 18,Wavy,Daily,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,Below 18,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+503,Hair Thinning,36-50,Straight,Alternate days,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+101,Hair Fall,Below 18,Curly,Daily,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+103,Hair Fall,26-35,Fine,Alternate days,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,Below 18,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+102,Hair Fall,Below 18,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+501,Hair Thinning,Below 18,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Once a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+402,Oily Scalp,Above 50,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+403,Oily Scalp,36-50,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,18-25,Straight,Daily,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,Above 50,Curly,Alternate days,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,36-50,Straight,Twice a week,No,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,18-25,Curly,Twice a week,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,18-25,Fine,Alternate days,No,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+103,Hair Fall,26-35,Wavy,Daily,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,26-35,Wavy,Once a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+503,Hair Thinning,18-25,Fine,Daily,No,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+302,Dry & Frizzy Hair,Below 18,Fine,Twice a week,Sometimes,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,36-50,Straight,Alternate days,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,Above 50,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+101,Hair Fall,26-35,Curly,Once a week,No,Hair coloring / bleaching,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+302,Dry & Frizzy Hair,36-50,Wavy,Once a week,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,Above 50,Fine,Alternate days,No,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,36-50,Curly,Daily,No,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,18-25,Curly,Alternate days,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,18-25,Thick / Coarse,Once a week,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+102,Hair Fall,36-50,Curly,Daily,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+103,Hair Fall,36-50,Fine,Once a week,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+402,Oily Scalp,18-25,Curly,Daily,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,26-35,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+303,Dry & Frizzy Hair,26-35,Wavy,Twice a week,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+501,Hair Thinning,36-50,Fine,Twice a week,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,Above 50,Curly,Daily,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,36-50,Wavy,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,Above 50,Wavy,Alternate days,No,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+501,Hair Thinning,18-25,Wavy,Daily,Sometimes,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+101,Hair Fall,Below 18,Curly,Twice a week,No,Hair coloring / bleaching,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+103,Hair Fall,Above 50,Fine,Daily,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,Above 50,Wavy,Twice a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,Below 18,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,18-25,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,36-50,Curly,Once a week,No,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+402,Oily Scalp,36-50,Curly,Daily,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+201,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+302,Dry & Frizzy Hair,26-35,Straight,Once a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,Below 18,Straight,Twice a week,Sometimes,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,26-35,Wavy,Once a week,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+303,Dry & Frizzy Hair,26-35,Straight,Once a week,Sometimes,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,36-50,Fine,Alternate days,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+301,Dry & Frizzy Hair,Above 50,Curly,Alternate days,No,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+201,Dandruff / Itchy Scalp,18-25,Curly,Once a week,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,Below 18,Fine,Once a week,Yes (regularly),Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,Below 18,Thick / Coarse,Daily,No,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,Below 18,Wavy,Daily,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+101,Hair Fall,Above 50,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+203,Dandruff / Itchy Scalp,36-50,Curly,Daily,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+403,Oily Scalp,26-35,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Straight,Daily,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,Above 50,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,Below 18,Curly,Twice a week,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,Below 18,Straight,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Alternate days,Yes (regularly),Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+501,Hair Thinning,18-25,Wavy,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,Above 50,Straight,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,26-35,Thick / Coarse,Twice a week,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+201,Dandruff / Itchy Scalp,Below 18,Straight,Daily,No,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+103,Hair Fall,36-50,Fine,Once a week,No,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+503,Hair Thinning,Above 50,Fine,Daily,No,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+503,Hair Thinning,18-25,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+102,Hair Fall,Below 18,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+503,Hair Thinning,26-35,Curly,Twice a week,No,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,26-35,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+303,Dry & Frizzy Hair,36-50,Curly,Once a week,Sometimes,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,Below 18,Straight,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+503,Hair Thinning,Below 18,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,Below 18,Thick / Coarse,Twice a week,No,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+403,Oily Scalp,Above 50,Fine,Alternate days,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,Below 18,Straight,Alternate days,Sometimes,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Once a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,18-25,Straight,Once a week,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+403,Oily Scalp,26-35,Curly,Twice a week,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,Below 18,Curly,Daily,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,Above 50,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+403,Oily Scalp,26-35,Wavy,Twice a week,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,26-35,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,36-50,Straight,Daily,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+202,Dandruff / Itchy Scalp,18-25,Straight,Twice a week,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,36-50,Curly,Twice a week,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+301,Dry & Frizzy Hair,36-50,Thick / Coarse,Daily,No,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+403,Oily Scalp,36-50,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,Above 50,Straight,Daily,Sometimes,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,Below 18,Fine,Daily,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+403,Oily Scalp,36-50,Straight,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+502,Hair Thinning,26-35,Thick / Coarse,Twice a week,No,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Twice a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Curly,Once a week,No,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+101,Hair Fall,Below 18,Wavy,Alternate days,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+401,Oily Scalp,36-50,Wavy,Twice a week,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+202,Dandruff / Itchy Scalp,18-25,Straight,Alternate days,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,18-25,Straight,Once a week,No,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+503,Hair Thinning,Above 50,Curly,Once a week,No,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,36-50,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,Above 50,Fine,Once a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+301,Dry & Frizzy Hair,18-25,Wavy,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,Below 18,Curly,Twice a week,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,26-35,Curly,Alternate days,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+303,Dry & Frizzy Hair,18-25,Curly,Once a week,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,Above 50,Fine,Once a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,36-50,Curly,Once a week,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+102,Hair Fall,18-25,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+303,Dry & Frizzy Hair,Below 18,Curly,Daily,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,Above 50,Wavy,Twice a week,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,26-35,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,Below 18,Straight,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+301,Dry & Frizzy Hair,Above 50,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+202,Dandruff / Itchy Scalp,18-25,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+202,Dandruff / Itchy Scalp,18-25,Wavy,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+402,Oily Scalp,26-35,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+301,Dry & Frizzy Hair,18-25,Fine,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+202,Dandruff / Itchy Scalp,36-50,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+301,Dry & Frizzy Hair,26-35,Curly,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+302,Dry & Frizzy Hair,26-35,Fine,Daily,Sometimes,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+302,Dry & Frizzy Hair,Above 50,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Once a week,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+101,Hair Fall,Above 50,Thick / Coarse,Once a week,Sometimes,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+503,Hair Thinning,26-35,Fine,Daily,Yes (regularly),Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+302,Dry & Frizzy Hair,36-50,Straight,Alternate days,No,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,Below 18,Thick / Coarse,Twice a week,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,36-50,Fine,Once a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,Below 18,Fine,Alternate days,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,18-25,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+102,Hair Fall,26-35,Curly,Once a week,No,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+302,Dry & Frizzy Hair,36-50,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+103,Hair Fall,Below 18,Thick / Coarse,Alternate days,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,36-50,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,Below 18,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,18-25,Fine,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,26-35,Fine,Twice a week,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+501,Hair Thinning,36-50,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,26-35,Wavy,Alternate days,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,36-50,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+502,Hair Thinning,26-35,Fine,Once a week,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,Below 18,Straight,Once a week,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+403,Oily Scalp,Below 18,Straight,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,36-50,Curly,Once a week,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,Below 18,Straight,Once a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+101,Hair Fall,26-35,Straight,Daily,Sometimes,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+502,Hair Thinning,18-25,Thick / Coarse,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Alternate days,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+101,Hair Fall,Below 18,Wavy,Daily,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+102,Hair Fall,Above 50,Wavy,Twice a week,No,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+403,Oily Scalp,18-25,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+201,Dandruff / Itchy Scalp,18-25,Straight,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+103,Hair Fall,36-50,Fine,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,Below 18,Straight,Daily,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+101,Hair Fall,26-35,Thick / Coarse,Daily,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+303,Dry & Frizzy Hair,Above 50,Wavy,Daily,Sometimes,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+503,Hair Thinning,36-50,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,26-35,Straight,Twice a week,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,18-25,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,Below 18,Straight,Daily,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+301,Dry & Frizzy Hair,Above 50,Curly,Daily,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,36-50,Thick / Coarse,Twice a week,No,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+302,Dry & Frizzy Hair,18-25,Curly,Alternate days,Sometimes,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+502,Hair Thinning,18-25,Fine,Once a week,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Once a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,36-50,Wavy,Twice a week,No,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+102,Hair Fall,Above 50,Curly,Twice a week,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+501,Hair Thinning,Above 50,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,36-50,Curly,Alternate days,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+303,Dry & Frizzy Hair,Below 18,Fine,Daily,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+302,Dry & Frizzy Hair,Below 18,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,26-35,Wavy,Alternate days,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+503,Hair Thinning,36-50,Straight,Daily,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,26-35,Wavy,Once a week,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,Below 18,Wavy,Twice a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,36-50,Fine,Once a week,No,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+503,Hair Thinning,26-35,Wavy,Daily,No,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,Below 18,Straight,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+301,Dry & Frizzy Hair,18-25,Curly,Daily,No,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,18-25,Curly,Daily,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,26-35,Fine,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,Above 50,Straight,Twice a week,Yes (regularly),Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+401,Oily Scalp,Above 50,Curly,Alternate days,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,18-25,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+302,Dry & Frizzy Hair,26-35,Straight,Alternate days,No,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+502,Hair Thinning,36-50,Straight,Twice a week,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,Above 50,Curly,Daily,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+302,Dry & Frizzy Hair,Above 50,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+501,Hair Thinning,36-50,Straight,Daily,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+401,Oily Scalp,36-50,Fine,Alternate days,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+103,Hair Fall,36-50,Fine,Once a week,Sometimes,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,Above 50,Thick / Coarse,Daily,Sometimes,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+503,Hair Thinning,26-35,Straight,Alternate days,Sometimes,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,18-25,Straight,Once a week,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+302,Dry & Frizzy Hair,Below 18,Wavy,Alternate days,Sometimes,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+102,Hair Fall,Below 18,Wavy,Once a week,Sometimes,No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+401,Oily Scalp,Below 18,Curly,Once a week,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,26-35,Thick / Coarse,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,Above 50,Fine,Alternate days,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Once a week,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+502,Hair Thinning,36-50,Curly,Once a week,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+303,Dry & Frizzy Hair,18-25,Curly,Twice a week,No,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+201,Dandruff / Itchy Scalp,Below 18,Fine,Once a week,Sometimes,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Wavy,Twice a week,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+403,Oily Scalp,Below 18,Fine,Twice a week,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+402,Oily Scalp,Above 50,Straight,Daily,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,26-35,Straight,Twice a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+302,Dry & Frizzy Hair,Above 50,Curly,Daily,Yes (regularly),Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+303,Dry & Frizzy Hair,Above 50,Straight,Alternate days,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,Above 50,Curly,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,36-50,Thick / Coarse,Once a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,18-25,Curly,Once a week,No,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+303,Dry & Frizzy Hair,36-50,Wavy,Once a week,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+101,Hair Fall,18-25,Thick / Coarse,Twice a week,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Daily,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+501,Hair Thinning,Below 18,Thick / Coarse,Once a week,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+101,Hair Fall,Above 50,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+103,Hair Fall,36-50,Thick / Coarse,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+102,Hair Fall,18-25,Curly,Daily,No,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+203,Dandruff / Itchy Scalp,26-35,Fine,Alternate days,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+301,Dry & Frizzy Hair,36-50,Curly,Daily,No,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+503,Hair Thinning,Above 50,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,18-25,Wavy,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+401,Oily Scalp,Above 50,Thick / Coarse,Daily,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+201,Dandruff / Itchy Scalp,36-50,Curly,Twice a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+501,Hair Thinning,Below 18,Fine,Twice a week,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,Below 18,Fine,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Straight,Once a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+501,Hair Thinning,Above 50,Curly,Daily,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+101,Hair Fall,18-25,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+301,Dry & Frizzy Hair,26-35,Straight,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+401,Oily Scalp,Above 50,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,26-35,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+302,Dry & Frizzy Hair,18-25,Curly,Twice a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,Below 18,Fine,Daily,Yes (regularly),Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+503,Hair Thinning,18-25,Fine,Alternate days,No,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+303,Dry & Frizzy Hair,Below 18,Fine,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+202,Dandruff / Itchy Scalp,Above 50,Fine,Alternate days,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,18-25,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+403,Oily Scalp,26-35,Straight,Once a week,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+402,Oily Scalp,Above 50,Fine,Twice a week,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,26-35,Fine,Twice a week,Sometimes,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+102,Hair Fall,36-50,Curly,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+403,Oily Scalp,26-35,Straight,Alternate days,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,36-50,Curly,Twice a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+103,Hair Fall,Below 18,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,26-35,Fine,Alternate days,No,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,18-25,Wavy,Twice a week,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,36-50,Fine,Daily,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,36-50,Wavy,Daily,Sometimes,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,Below 18,Fine,Twice a week,No,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+502,Hair Thinning,Above 50,Straight,Daily,Yes (regularly),No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,Above 50,Wavy,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,26-35,Wavy,Daily,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,26-35,Fine,Daily,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,18-25,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,26-35,Wavy,Once a week,No,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+301,Dry & Frizzy Hair,Above 50,Fine,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+502,Hair Thinning,Above 50,Fine,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+403,Oily Scalp,18-25,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,36-50,Straight,Daily,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+503,Hair Thinning,26-35,Curly,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,Below 18,Thick / Coarse,Daily,No,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,36-50,Wavy,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,Above 50,Thick / Coarse,Once a week,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+201,Dandruff / Itchy Scalp,26-35,Straight,Once a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,26-35,Wavy,Once a week,No,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+501,Hair Thinning,18-25,Thick / Coarse,Twice a week,Yes (regularly),No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+303,Dry & Frizzy Hair,18-25,Wavy,Once a week,No,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,Above 50,Curly,Once a week,No,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,Below 18,Thick / Coarse,Daily,Yes (regularly),No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+403,Oily Scalp,18-25,Wavy,Alternate days,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,Above 50,Thick / Coarse,Alternate days,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,Below 18,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,Below 18,Wavy,Daily,Yes (regularly),No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Twice a week,No,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+301,Dry & Frizzy Hair,26-35,Curly,Twice a week,No,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+301,Dry & Frizzy Hair,Above 50,Thick / Coarse,Daily,Sometimes,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,26-35,Thick / Coarse,Daily,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,18-25,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+302,Dry & Frizzy Hair,Above 50,Thick / Coarse,Alternate days,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,26-35,Wavy,Once a week,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+503,Hair Thinning,Below 18,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+302,Dry & Frizzy Hair,26-35,Straight,Once a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+502,Hair Thinning,36-50,Thick / Coarse,Twice a week,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,26-35,Fine,Once a week,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+103,Hair Fall,18-25,Fine,Daily,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+301,Dry & Frizzy Hair,36-50,Wavy,Once a week,Sometimes,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Fine,Alternate days,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,18-25,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+402,Oily Scalp,36-50,Curly,Twice a week,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,Above 50,Straight,Once a week,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+203,Dandruff / Itchy Scalp,36-50,Fine,Daily,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+301,Dry & Frizzy Hair,Above 50,Wavy,Twice a week,No,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Wavy,Twice a week,No,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,Above 50,Thick / Coarse,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+501,Hair Thinning,18-25,Straight,Once a week,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,26-35,Wavy,Twice a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,26-35,Wavy,Twice a week,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,36-50,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+503,Hair Thinning,Above 50,Fine,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,36-50,Thick / Coarse,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,Above 50,Straight,Daily,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+401,Oily Scalp,Above 50,Wavy,Alternate days,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,Above 50,Thick / Coarse,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,26-35,Wavy,Twice a week,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,36-50,Fine,Daily,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Twice a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+102,Hair Fall,26-35,Thick / Coarse,Twice a week,No,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,36-50,Straight,Once a week,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,Above 50,Thick / Coarse,Twice a week,Yes (regularly),No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+303,Dry & Frizzy Hair,18-25,Curly,Daily,Sometimes,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,36-50,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+502,Hair Thinning,18-25,Straight,Alternate days,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,36-50,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,Above 50,Curly,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,36-50,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+301,Dry & Frizzy Hair,Below 18,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+502,Hair Thinning,18-25,Thick / Coarse,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,18-25,Fine,Alternate days,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+101,Hair Fall,26-35,Curly,Once a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+301,Dry & Frizzy Hair,Above 50,Curly,Twice a week,Sometimes,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Curly,Alternate days,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,36-50,Wavy,Twice a week,No,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+202,Dandruff / Itchy Scalp,18-25,Wavy,Twice a week,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,Above 50,Straight,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+501,Hair Thinning,Below 18,Curly,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+101,Hair Fall,Below 18,Curly,Daily,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Fine,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+102,Hair Fall,36-50,Straight,Twice a week,Yes (regularly),Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+101,Hair Fall,Below 18,Straight,Daily,Yes (regularly),No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+203,Dandruff / Itchy Scalp,26-35,Wavy,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,Above 50,Fine,Once a week,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+102,Hair Fall,Above 50,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+503,Hair Thinning,Above 50,Curly,Daily,Sometimes,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+402,Oily Scalp,36-50,Thick / Coarse,Daily,Sometimes,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,18-25,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+503,Hair Thinning,18-25,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+402,Oily Scalp,18-25,Wavy,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+301,Dry & Frizzy Hair,Above 50,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+203,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Twice a week,No,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+403,Oily Scalp,18-25,Curly,Once a week,No,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+503,Hair Thinning,26-35,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,Above 50,Fine,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+103,Hair Fall,18-25,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,Below 18,Wavy,Twice a week,Sometimes,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+203,Dandruff / Itchy Scalp,18-25,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,Below 18,Curly,Daily,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+401,Oily Scalp,Below 18,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+202,Dandruff / Itchy Scalp,26-35,Fine,Daily,No,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+201,Dandruff / Itchy Scalp,18-25,Straight,Twice a week,Sometimes,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+501,Hair Thinning,26-35,Fine,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+202,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+101,Hair Fall,Below 18,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+503,Hair Thinning,Above 50,Thick / Coarse,Twice a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+501,Hair Thinning,26-35,Curly,Daily,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+102,Hair Fall,Below 18,Thick / Coarse,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+303,Dry & Frizzy Hair,Above 50,Straight,Once a week,Sometimes,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+501,Hair Thinning,26-35,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+303,Dry & Frizzy Hair,Below 18,Wavy,Daily,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+203,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Once a week,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+501,Hair Thinning,18-25,Curly,Once a week,No,Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,36-50,Fine,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+303,Dry & Frizzy Hair,Below 18,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,26-35,Wavy,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,18-25,Fine,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,Below 18,Thick / Coarse,Alternate days,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+503,Hair Thinning,36-50,Fine,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+501,Hair Thinning,Below 18,Wavy,Alternate days,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+302,Dry & Frizzy Hair,Above 50,Curly,Once a week,No,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+301,Dry & Frizzy Hair,Below 18,Fine,Twice a week,No,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+101,Hair Fall,26-35,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+302,Dry & Frizzy Hair,26-35,Thick / Coarse,Twice a week,Sometimes,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+103,Hair Fall,26-35,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,Below 18,Wavy,Twice a week,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,18-25,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+502,Hair Thinning,36-50,Curly,Alternate days,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+302,Dry & Frizzy Hair,18-25,Thick / Coarse,Twice a week,No,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,36-50,Wavy,Daily,Sometimes,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,36-50,Straight,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+101,Hair Fall,26-35,Straight,Twice a week,No,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+401,Oily Scalp,Below 18,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+103,Hair Fall,Below 18,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,Below 18,Fine,Daily,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Fine,Once a week,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,26-35,Fine,Alternate days,No,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+202,Dandruff / Itchy Scalp,26-35,Wavy,Daily,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+402,Oily Scalp,Above 50,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Once a week,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+201,Dandruff / Itchy Scalp,36-50,Straight,Daily,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+101,Hair Fall,18-25,Straight,Twice a week,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,26-35,Wavy,Alternate days,Sometimes,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,18-25,Curly,Once a week,No,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+502,Hair Thinning,Above 50,Curly,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,18-25,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+203,Dandruff / Itchy Scalp,18-25,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,Below 18,Curly,Daily,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+102,Hair Fall,18-25,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+403,Oily Scalp,Above 50,Straight,Alternate days,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+502,Hair Thinning,36-50,Fine,Twice a week,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,26-35,Fine,Daily,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,Above 50,Fine,Daily,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Straight,Daily,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,18-25,Fine,Daily,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+303,Dry & Frizzy Hair,26-35,Wavy,Once a week,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+403,Oily Scalp,Below 18,Thick / Coarse,Daily,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+502,Hair Thinning,18-25,Fine,Once a week,No,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,36-50,Curly,Daily,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,Below 18,Thick / Coarse,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,Above 50,Fine,Once a week,Sometimes,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+202,Dandruff / Itchy Scalp,Below 18,Fine,Once a week,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,Below 18,Wavy,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+202,Dandruff / Itchy Scalp,Below 18,Curly,Once a week,No,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+301,Dry & Frizzy Hair,18-25,Thick / Coarse,Twice a week,Sometimes,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+401,Oily Scalp,36-50,Fine,Daily,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,36-50,Curly,Twice a week,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+202,Dandruff / Itchy Scalp,Below 18,Fine,Alternate days,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+403,Oily Scalp,Above 50,Curly,Daily,No,Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+501,Hair Thinning,26-35,Wavy,Once a week,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,Below 18,Straight,Twice a week,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+103,Hair Fall,36-50,Straight,Twice a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,Above 50,Thick / Coarse,Twice a week,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+202,Dandruff / Itchy Scalp,18-25,Fine,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+503,Hair Thinning,26-35,Curly,Once a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+203,Dandruff / Itchy Scalp,Above 50,Fine,Twice a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,18-25,Thick / Coarse,Once a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+202,Dandruff / Itchy Scalp,26-35,Straight,Daily,No,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,18-25,Curly,Twice a week,Sometimes,No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+201,Dandruff / Itchy Scalp,18-25,Wavy,Alternate days,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+302,Dry & Frizzy Hair,Above 50,Straight,Twice a week,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+403,Oily Scalp,Above 50,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+401,Oily Scalp,18-25,Curly,Once a week,No,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,Above 50,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+202,Dandruff / Itchy Scalp,26-35,Straight,Twice a week,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+103,Hair Fall,36-50,Thick / Coarse,Twice a week,Yes (regularly),Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,18-25,Fine,Once a week,Yes (regularly),Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+402,Oily Scalp,Above 50,Curly,Twice a week,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Straight,Twice a week,No,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+302,Dry & Frizzy Hair,18-25,Curly,Once a week,No,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+203,Dandruff / Itchy Scalp,18-25,Fine,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+102,Hair Fall,18-25,Straight,Once a week,Sometimes,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+503,Hair Thinning,Below 18,Fine,Alternate days,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+202,Dandruff / Itchy Scalp,36-50,Curly,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+402,Oily Scalp,Above 50,Fine,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,36-50,Straight,Daily,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,26-35,Curly,Once a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+403,Oily Scalp,Below 18,Wavy,Alternate days,No,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,36-50,Straight,Twice a week,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Fine,Twice a week,No,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+502,Hair Thinning,Below 18,Straight,Twice a week,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,36-50,Straight,Twice a week,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+101,Hair Fall,26-35,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+303,Dry & Frizzy Hair,26-35,Curly,Once a week,Sometimes,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+303,Dry & Frizzy Hair,36-50,Fine,Alternate days,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+302,Dry & Frizzy Hair,Below 18,Fine,Alternate days,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,36-50,Curly,Alternate days,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,Above 50,Fine,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+401,Oily Scalp,Below 18,Thick / Coarse,Daily,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+303,Dry & Frizzy Hair,26-35,Curly,Daily,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,Below 18,Wavy,Twice a week,No,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Curly,Once a week,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+103,Hair Fall,36-50,Curly,Daily,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,Below 18,Wavy,Alternate days,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+301,Dry & Frizzy Hair,Above 50,Thick / Coarse,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+202,Dandruff / Itchy Scalp,26-35,Straight,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+102,Hair Fall,Above 50,Straight,Daily,No,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,26-35,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,26-35,Curly,Daily,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+502,Hair Thinning,Above 50,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,36-50,Straight,Once a week,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,Below 18,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,26-35,Wavy,Once a week,Yes (regularly),No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+501,Hair Thinning,36-50,Wavy,Twice a week,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,36-50,Curly,Once a week,No,Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,36-50,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+102,Hair Fall,36-50,Thick / Coarse,Alternate days,Sometimes,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+302,Dry & Frizzy Hair,18-25,Fine,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,26-35,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,18-25,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+302,Dry & Frizzy Hair,18-25,Straight,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+501,Hair Thinning,Below 18,Curly,Twice a week,No,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+102,Hair Fall,36-50,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,Below 18,Thick / Coarse,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,Below 18,Straight,Daily,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Once a week,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+502,Hair Thinning,18-25,Straight,Twice a week,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+502,Hair Thinning,Above 50,Fine,Alternate days,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,Above 50,Fine,Once a week,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,36-50,Straight,Alternate days,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,18-25,Wavy,Daily,Sometimes,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+102,Hair Fall,Above 50,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+502,Hair Thinning,26-35,Curly,Twice a week,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+501,Hair Thinning,Below 18,Wavy,Alternate days,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+302,Dry & Frizzy Hair,36-50,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+201,Dandruff / Itchy Scalp,Below 18,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+302,Dry & Frizzy Hair,36-50,Wavy,Twice a week,No,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+303,Dry & Frizzy Hair,Above 50,Straight,Daily,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,Below 18,Curly,Once a week,Sometimes,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,26-35,Fine,Daily,No,Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+501,Hair Thinning,36-50,Wavy,Twice a week,Yes (regularly),No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,36-50,Fine,Daily,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+301,Dry & Frizzy Hair,26-35,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+403,Oily Scalp,Below 18,Curly,Once a week,No,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,36-50,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+202,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Twice a week,Yes (regularly),No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+103,Hair Fall,18-25,Fine,Alternate days,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,Above 50,Straight,Once a week,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+302,Dry & Frizzy Hair,18-25,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Fine,Twice a week,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Alternate days,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Straight,Twice a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Daily,No,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+401,Oily Scalp,Below 18,Fine,Twice a week,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+103,Hair Fall,26-35,Straight,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,26-35,Straight,Daily,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,18-25,Curly,Once a week,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+403,Oily Scalp,18-25,Thick / Coarse,Once a week,No,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+303,Dry & Frizzy Hair,Below 18,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+303,Dry & Frizzy Hair,26-35,Wavy,Twice a week,Sometimes,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,36-50,Thick / Coarse,Once a week,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,36-50,Wavy,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+303,Dry & Frizzy Hair,36-50,Thick / Coarse,Daily,Sometimes,Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+201,Dandruff / Itchy Scalp,36-50,Straight,Once a week,Yes (regularly),Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+301,Dry & Frizzy Hair,26-35,Wavy,Once a week,No,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+103,Hair Fall,26-35,Fine,Twice a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+403,Oily Scalp,36-50,Thick / Coarse,Twice a week,Sometimes,No,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+202,Dandruff / Itchy Scalp,36-50,Curly,Twice a week,Sometimes,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,Above 50,Fine,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+503,Hair Thinning,Below 18,Curly,Once a week,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+301,Dry & Frizzy Hair,26-35,Wavy,Twice a week,Sometimes,No,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+203,Dandruff / Itchy Scalp,Above 50,Curly,Once a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+403,Oily Scalp,26-35,Fine,Twice a week,Sometimes,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+501,Hair Thinning,Above 50,Fine,Once a week,No,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+501,Hair Thinning,26-35,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+401,Oily Scalp,Below 18,Fine,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,26-35,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+301,Dry & Frizzy Hair,18-25,Fine,Twice a week,Sometimes,Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+201,Dandruff / Itchy Scalp,26-35,Fine,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+402,Oily Scalp,26-35,Thick / Coarse,Twice a week,Sometimes,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,Below 18,Wavy,Once a week,Sometimes,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+301,Dry & Frizzy Hair,18-25,Fine,Daily,No,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+501,Hair Thinning,26-35,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+402,Oily Scalp,Below 18,Straight,Once a week,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,18-25,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,18-25,Thick / Coarse,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,36-50,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+101,Hair Fall,26-35,Wavy,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+303,Dry & Frizzy Hair,36-50,Wavy,Alternate days,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,Above 50,Wavy,Twice a week,Yes (regularly),Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,36-50,Curly,Alternate days,Sometimes,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+501,Hair Thinning,36-50,Fine,Alternate days,Sometimes,No,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+502,Hair Thinning,36-50,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+402,Oily Scalp,36-50,Thick / Coarse,Daily,Yes (regularly),No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,Above 50,Wavy,Twice a week,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+103,Hair Fall,Above 50,Thick / Coarse,Once a week,Sometimes,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+402,Oily Scalp,18-25,Straight,Daily,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,36-50,Wavy,Twice a week,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+403,Oily Scalp,36-50,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,36-50,Wavy,Alternate days,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+303,Dry & Frizzy Hair,18-25,Wavy,Twice a week,Sometimes,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,26-35,Wavy,Daily,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+203,Dandruff / Itchy Scalp,26-35,Fine,Alternate days,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+402,Oily Scalp,Above 50,Thick / Coarse,Once a week,No,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+502,Hair Thinning,Above 50,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+401,Oily Scalp,18-25,Straight,Once a week,Yes (regularly),No,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+202,Dandruff / Itchy Scalp,36-50,Straight,Daily,No,Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+301,Dry & Frizzy Hair,36-50,Curly,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+503,Hair Thinning,18-25,Straight,Once a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,Below 18,Curly,Daily,No,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+503,Hair Thinning,26-35,Fine,Daily,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,26-35,Curly,Daily,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+302,Dry & Frizzy Hair,Below 18,Curly,Daily,No,No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,26-35,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,Above 50,Fine,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+103,Hair Fall,Below 18,Thick / Coarse,Once a week,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,18-25,Wavy,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+101,Hair Fall,18-25,Wavy,Twice a week,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+303,Dry & Frizzy Hair,36-50,Thick / Coarse,Twice a week,Yes (regularly),No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+103,Hair Fall,18-25,Fine,Daily,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+101,Hair Fall,18-25,Wavy,Twice a week,Sometimes,Hair coloring / bleaching,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+203,Dandruff / Itchy Scalp,26-35,Wavy,Once a week,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,Below 18,Curly,Once a week,No,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+101,Hair Fall,18-25,Wavy,Once a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+202,Dandruff / Itchy Scalp,Above 50,Straight,Alternate days,Yes (regularly),Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+101,Hair Fall,26-35,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+103,Hair Fall,Above 50,Thick / Coarse,Daily,Sometimes,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,Below 18,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+503,Hair Thinning,26-35,Straight,Daily,Sometimes,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,36-50,Fine,Once a week,Sometimes,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,18-25,Fine,Alternate days,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Daily,No,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+302,Dry & Frizzy Hair,26-35,Curly,Once a week,Sometimes,Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+401,Oily Scalp,36-50,Curly,Twice a week,Sometimes,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+102,Hair Fall,Below 18,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+103,Hair Fall,36-50,Straight,Alternate days,Sometimes,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+302,Dry & Frizzy Hair,26-35,Thick / Coarse,Once a week,Sometimes,Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+402,Oily Scalp,18-25,Curly,Alternate days,Sometimes,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+503,Hair Thinning,Below 18,Fine,Once a week,Yes (regularly),No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+402,Oily Scalp,Above 50,Thick / Coarse,Alternate days,No,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,Above 50,Straight,Daily,No,No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,18-25,Curly,Alternate days,No,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+201,Dandruff / Itchy Scalp,Above 50,Curly,Alternate days,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+502,Hair Thinning,36-50,Straight,Once a week,Yes (regularly),Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,26-35,Straight,Alternate days,No,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+502,Hair Thinning,Below 18,Fine,Once a week,Sometimes,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,36-50,Thick / Coarse,Daily,Yes (regularly),Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+201,Dandruff / Itchy Scalp,36-50,Wavy,Daily,No,Hair coloring / bleaching,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+103,Hair Fall,Below 18,Straight,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+102,Hair Fall,Above 50,Thick / Coarse,Daily,No,No,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+102,Hair Fall,18-25,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+101,Hair Fall,36-50,Wavy,Alternate days,No,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+201,Dandruff / Itchy Scalp,18-25,Curly,Twice a week,No,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+101,Hair Fall,Below 18,Thick / Coarse,Twice a week,Yes (regularly),No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+503,Hair Thinning,Below 18,Thick / Coarse,Alternate days,No,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+503,Hair Thinning,36-50,Fine,Daily,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,36-50,Curly,Alternate days,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+202,Dandruff / Itchy Scalp,36-50,Thick / Coarse,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Curly,Once a week,No,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,36-50,Straight,Once a week,No,Medical treatments (hair fall treatment),"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+303,Dry & Frizzy Hair,Above 50,Straight,Twice a week,No,Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+302,Dry & Frizzy Hair,36-50,Thick / Coarse,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+202,Dandruff / Itchy Scalp,26-35,Thick / Coarse,Daily,Sometimes,Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+103,Hair Fall,26-35,Fine,Daily,No,Hair coloring / bleaching,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+203,Dandruff / Itchy Scalp,26-35,Wavy,Once a week,No,Medical treatments (hair fall treatment),"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+102,Hair Fall,Above 50,Straight,Daily,Sometimes,Medical treatments (hair fall treatment),"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+303,Dry & Frizzy Hair,Above 50,Curly,Twice a week,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+502,Hair Thinning,18-25,Curly,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,Above 50,Straight,Twice a week,No,Keratin / smoothening / rebonding,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,Above 50,Straight,Daily,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+201,Dandruff / Itchy Scalp,Above 50,Thick / Coarse,Twice a week,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,26-35,Fine,Once a week,Yes (regularly),Medical treatments (hair fall treatment),Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+101,Hair Fall,36-50,Straight,Twice a week,No,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+201,Dandruff / Itchy Scalp,18-25,Curly,Once a week,No,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+501,Hair Thinning,18-25,Straight,Once a week,Sometimes,Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+102,Hair Fall,36-50,Straight,Alternate days,No,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+103,Hair Fall,18-25,Fine,Alternate days,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+103,Hair Fall,Below 18,Curly,Alternate days,No,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+403,Oily Scalp,Below 18,Wavy,Alternate days,Yes (regularly),Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+302,Dry & Frizzy Hair,18-25,Straight,Alternate days,Yes (regularly),Hair coloring / bleaching,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+301,Dry & Frizzy Hair,Above 50,Curly,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+502,Hair Thinning,Below 18,Straight,Daily,No,Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+102,Hair Fall,26-35,Straight,Once a week,Sometimes,Hair coloring / bleaching,"Onion juice, aloe vera",Apply diluted onion juice,extract juice and mix,20 mins,3
+403,Oily Scalp,Above 50,Wavy,Daily,No,Hair coloring / bleaching,"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+201,Dandruff / Itchy Scalp,Above 50,Wavy,Twice a week,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+503,Hair Thinning,36-50,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+201,Dandruff / Itchy Scalp,18-25,Thick / Coarse,Daily,No,Keratin / smoothening / rebonding,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,Above 50,Curly,Alternate days,No,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,Above 50,Curly,Twice a week,No,Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+401,Oily Scalp,Above 50,Straight,Alternate days,Sometimes,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+201,Dandruff / Itchy Scalp,26-35,Wavy,Alternate days,Sometimes,No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,18-25,Curly,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+503,Hair Thinning,26-35,Wavy,Once a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+203,Dandruff / Itchy Scalp,26-35,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,18-25,Fine,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+301,Dry & Frizzy Hair,36-50,Fine,Twice a week,Yes (regularly),Hair coloring / bleaching,"Banana, honey",Banana honey mask,mash and mix,40 mins,2
+402,Oily Scalp,Below 18,Thick / Coarse,Daily,Yes (regularly),Hair coloring / bleaching,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+402,Oily Scalp,Below 18,Wavy,Alternate days,Yes (regularly),No,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+302,Dry & Frizzy Hair,18-25,Fine,Alternate days,Yes (regularly),No,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+303,Dry & Frizzy Hair,26-35,Fine,Once a week,Yes (regularly),Hair coloring / bleaching,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+302,Dry & Frizzy Hair,18-25,Thick / Coarse,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera, flaxseed",Apply flaxseed gel,boil flaxseeds to gel,30 mins,2
+101,Hair Fall,36-50,Thick / Coarse,Daily,Sometimes,Keratin / smoothening / rebonding,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+103,Hair Fall,36-50,Thick / Coarse,Twice a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+503,Hair Thinning,18-25,Fine,Daily,No,Medical treatments (hair fall treatment),"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+202,Dandruff / Itchy Scalp,Below 18,Thick / Coarse,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+501,Hair Thinning,Above 50,Curly,Daily,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+103,Hair Fall,18-25,Fine,Daily,Sometimes,No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+201,Dandruff / Itchy Scalp,26-35,Curly,Daily,Sometimes,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,36-50,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+203,Dandruff / Itchy Scalp,Above 50,Straight,Daily,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+202,Dandruff / Itchy Scalp,26-35,Straight,Twice a week,Sometimes,Hair coloring / bleaching,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+502,Hair Thinning,18-25,Curly,Alternate days,Yes (regularly),Hair coloring / bleaching,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+103,Hair Fall,Above 50,Straight,Twice a week,Sometimes,Medical treatments (hair fall treatment),Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+503,Hair Thinning,26-35,Fine,Twice a week,No,No,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+502,Hair Thinning,18-25,Thick / Coarse,Alternate days,Sometimes,No,"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+201,Dandruff / Itchy Scalp,26-35,Straight,Once a week,Yes (regularly),No,"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+303,Dry & Frizzy Hair,Below 18,Straight,Alternate days,Yes (regularly),Keratin / smoothening / rebonding,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+402,Oily Scalp,Above 50,Thick / Coarse,Daily,No,Keratin / smoothening / rebonding,Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+201,Dandruff / Itchy Scalp,26-35,Wavy,Twice a week,Sometimes,Medical treatments (hair fall treatment),"Neem leaves, water",Use neem water rinse,boil and strain,15 mins,2
+202,Dandruff / Itchy Scalp,36-50,Fine,Daily,Yes (regularly),Medical treatments (hair fall treatment),"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,Below 18,Wavy,Alternate days,No,Medical treatments (hair fall treatment),"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+501,Hair Thinning,Below 18,Curly,Once a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+203,Dandruff / Itchy Scalp,Above 50,Curly,Twice a week,No,Keratin / smoothening / rebonding,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+203,Dandruff / Itchy Scalp,18-25,Wavy,Once a week,Yes (regularly),Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+101,Hair Fall,Below 18,Thick / Coarse,Once a week,Sometimes,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+503,Hair Thinning,Below 18,Thick / Coarse,Alternate days,Sometimes,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+203,Dandruff / Itchy Scalp,Below 18,Wavy,Once a week,Sometimes,No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+502,Hair Thinning,Above 50,Straight,Alternate days,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+203,Dandruff / Itchy Scalp,36-50,Fine,Once a week,No,Hair coloring / bleaching,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+401,Oily Scalp,Below 18,Fine,Daily,No,Hair coloring / bleaching,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+502,Hair Thinning,18-25,Wavy,Daily,Sometimes,Medical treatments (hair fall treatment),"Amla powder, curd",Amla mask,mix into paste,30 mins,2
+303,Dry & Frizzy Hair,Below 18,Curly,Daily,No,No,Coconut milk,Apply coconut milk mask,apply warm milk,45 mins,1
+202,Dandruff / Itchy Scalp,18-25,Fine,Daily,No,No,"Aloe vera gel, lemon",Apply aloe and lemon,mix and apply to scalp,20 mins,3
+401,Oily Scalp,Below 18,Thick / Coarse,Alternate days,No,Keratin / smoothening / rebonding,"Green tea, lemon",Green tea rinse,brew and cool,15 mins,2
+402,Oily Scalp,18-25,Wavy,Alternate days,Sometimes,Medical treatments (hair fall treatment),Apple cider vinegar,Diluted ACV rinse,dilute with water,10 mins,2
+101,Hair Fall,Below 18,Curly,Once a week,No,No,"Fenugreek seeds, curd",Apply fenugreek mask,soak and grind,30 mins,2
+503,Hair Thinning,36-50,Straight,Twice a week,Sometimes,Keratin / smoothening / rebonding,"Fenugreek, coconut oil",Fenugreek infused oil,infuse in warm oil,overnight,3
+103,Hair Fall,18-25,Curly,Once a week,Yes (regularly),No,Rosemary water,Use rosemary water spray,boil and cool,leave on,daily
+501,Hair Thinning,Below 18,Thick / Coarse,Twice a week,Yes (regularly),Keratin / smoothening / rebonding,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
+403,Oily Scalp,26-35,Wavy,Alternate days,Yes (regularly),Medical treatments (hair fall treatment),"Cucumber, aloe vera",Cucumber cooling mask,blend and apply,20 mins,3
+203,Dandruff / Itchy Scalp,26-35,Fine,Daily,Yes (regularly),No,"Curd, tea tree oil",Apply curd and tea tree oil,mix a few drops,30 mins,2
+501,Hair Thinning,26-35,Straight,Twice a week,Yes (regularly),Hair coloring / bleaching,"Castor oil, coconut oil",Massage castor oil,warm and massage,overnight,2
