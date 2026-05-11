@@ -195,124 +195,17 @@ class CareChatbot(ttk.Frame):
     def _upload_image(self):
         from tkinter import filedialog
         file_path = filedialog.askopenfilename(
-            title="Choose skin image",
-            filetypes=[("Image files", "*.jpg *.jpeg *.png *.webp"), ("All files", "*.*")],
+            title='Choose skin image',
+            filetypes=[('Image files', '*.jpg *.jpeg *.png *.webp'), ('All files', '*.*')],
         )
         if file_path:
-            self._handle_answer(file_path, f"[Uploaded Image]")
+            self._handle_answer(file_path, '[Uploaded Image]')
 
     def _handle_answer(self, value, display_text):
-        self.options_frame.pack_forget()
-        for widget in self.options_frame.winfo_children():
-            widget.destroy()
-        
-        self._append_message("You", display_text)
+        self._append_message('You', display_text)
         q = self.questions[self.current_q]
-        if value != "skip":
-            self.answers[q["field"]] = value
-        self.current_q += 1
-        self._next_question()
-
-
-
-class CareChatbot(ttk.Frame):
-    def __init__(self, parent, title, questions, done_callback, app_ref):
-        super().__init__(parent, padding=12)
-        self.app_ref = app_ref
-        self.title = title
-        self.questions = questions
-        self.done_callback = done_callback
-        self.answers = {}
-        self.current_q = 0
-        
-        header = ttk.Frame(self)
-        header.pack(fill="x")
-        ttk.Label(header, text=title, style="Panel.TLabel", font=("Segoe UI", 16, "bold")).pack(anchor="w")
-        ttk.Label(header, text="Please answer the following questions.", style="Muted.Panel.TLabel").pack(anchor="w", pady=(0, 10))
-        
-        self.chat_area = tk.Text(self, state="disabled", wrap="word", bg=COLORS["surface"], fg=COLORS["ink"], font=("Segoe UI", 11), borderwidth=0, padx=12, pady=12)
-        self.chat_area.pack(fill="both", expand=True, pady=(0, 10))
-        
-        self.controls_area = ttk.Frame(self, style="Soft.TFrame", padding=12)
-        self.controls_area.pack(fill="x")
-        
-        # Configure text tags
-        self.chat_area.tag_configure("bot_name", font=("Segoe UI", 11, "bold"), foreground=COLORS["primary"])
-        self.chat_area.tag_configure("user_name", font=("Segoe UI", 11, "bold"), foreground=COLORS["accent"])
-        self.chat_area.tag_configure("msg", font=("Segoe UI", 11))
-        
-        self._next_question()
-
-    def _append_message(self, sender, text):
-        self.chat_area.configure(state="normal")
-        tag = "bot_name" if sender == "Bot" else "user_name"
-        self.chat_area.insert("end", f"{sender}: ", tag)
-        self.chat_area.insert("end", f"{text}\n\n", "msg")
-        self.chat_area.configure(state="disabled")
-        self.chat_area.see("end")
-        
-    def _next_question(self):
-        for widget in self.controls_area.winfo_children():
-            widget.destroy()
-            
-        if self.current_q >= len(self.questions):
-            self._append_message("Bot", "Thank you! Generating your recommendation...")
-            self.done_callback(self.answers)
-            return
-
-        q = self.questions[self.current_q]
-        self._append_message("Bot", q["label"])
-        
-        if q["field"] == "image":
-            ttk.Button(self.controls_area, text="Upload Skin Image", command=self._upload_image).pack(side="left", padx=5)
-            ttk.Button(self.controls_area, text="Skip", command=lambda: self._handle_answer("skip", "Skipped image upload")).pack(side="left", padx=5)
-        elif q["field"] == "allergic_ingredients":
-            entry = ttk.Entry(self.controls_area, width=50)
-            entry.pack(side="left", padx=5, fill="x", expand=True)
-            ttk.Button(self.controls_area, text="Send", style="Primary.TButton", command=lambda: self._handle_answer(entry.get(), entry.get() or "None")).pack(side="left", padx=5)
-        elif q.get("multi"):
-            ttk.Label(self.controls_area, text="Select multiple:").pack(side="top", anchor="w")
-            listbox_frame = ttk.Frame(self.controls_area)
-            listbox_frame.pack(side="top", fill="x", expand=True)
-            
-            scrollbar = ttk.Scrollbar(listbox_frame)
-            scrollbar.pack(side="right", fill="y")
-            
-            self.listbox = tk.Listbox(listbox_frame, selectmode=tk.MULTIPLE, height=6, yscrollcommand=scrollbar.set, bg=COLORS["surface"], fg=COLORS["ink"], font=("Segoe UI", 10))
-            for opt in q["options"]:
-                self.listbox.insert("end", opt)
-            self.listbox.pack(side="left", fill="x", expand=True)
-            scrollbar.config(command=self.listbox.yview)
-            
-            def on_submit():
-                sel_indices = self.listbox.curselection()
-                if not sel_indices:
-                    from tkinter import messagebox
-                    messagebox.showwarning("Warning", "Select at least one option!")
-                    return
-                sel_vals = [q["options"][i] for i in sel_indices]
-                self._handle_answer(",".join(sel_vals), ", ".join(sel_vals))
-            ttk.Button(self.controls_area, text="Confirm Selection", style="Primary.TButton", command=on_submit).pack(side="top", pady=5)
-        else:
-            for i, opt in enumerate(q["options"]):
-                ttk.Button(self.controls_area, text=opt, command=lambda o=opt: self._handle_answer(o, o)).grid(row=i//3, column=i%3, padx=5, pady=5, sticky="ew")
-            for j in range(3):
-                self.controls_area.grid_columnconfigure(j, weight=1)
-
-    def _upload_image(self):
-        from tkinter import filedialog
-        file_path = filedialog.askopenfilename(
-            title="Choose skin image",
-            filetypes=[("Image files", "*.jpg *.jpeg *.png *.webp"), ("All files", "*.*")],
-        )
-        if file_path:
-            self._handle_answer(file_path, f"[Uploaded Image]")
-
-    def _handle_answer(self, value, display_text):
-        self._append_message("You", display_text)
-        q = self.questions[self.current_q]
-        if value != "skip":
-            self.answers[q["field"]] = value
+        if value != 'skip':
+            self.answers[q['field']] = value
         self.current_q += 1
         self._next_question()
 
@@ -320,43 +213,48 @@ class RecommendationDesktopApp(tk.Tk):
     def __init__(self):
         super().__init__()
 
-        self.title("glow vth flow")
-        self.geometry("1120x896")
+        self.title('glow vth flow')
+        self.geometry('1120x896')
         self.minsize(920, 736)
+        
+        try:
+            self.state('zoomed')
+        except tk.TclError:
+            self.attributes('-zoomed', True)
 
         self.hair_fields = {}
         self.skin_fields = {}
-        self.skin_image_path = tk.StringVar(value="")
+        self.skin_image_path = tk.StringVar(value='')
         self._image_refs = []
         self.current_user = None
 
-        self.configure(bg=COLORS["bg"])
+        self.configure(bg=COLORS['bg'])
         self._configure_styles()
-        self._build_home_page()
+        self._build_intro_page()
 
     def _configure_styles(self):
         style = ttk.Style(self)
-        style.theme_use("clam")
-        style.configure("TFrame", background=COLORS["bg"])
-        style.configure("Panel.TFrame", background=COLORS["surface"], borderwidth=1, relief="solid")
-        style.configure("Soft.TFrame", background=COLORS["surface_alt"])
-        style.configure("TLabel", background=COLORS["bg"], foreground=COLORS["ink"], font=("Segoe UI", 10))
-        style.configure("Title.TLabel", background=COLORS["bg"], foreground=COLORS["ink"], font=("Segoe UI", 22, "bold"))
-        style.configure("Hero.TLabel", background=COLORS["surface"], foreground=COLORS["ink"], font=("Segoe UI", 24, "bold"))
-        style.configure("Subtitle.TLabel", background=COLORS["bg"], foreground=COLORS["muted"], font=("Segoe UI", 10))
-        style.configure("Panel.TLabel", background=COLORS["surface"], foreground=COLORS["ink"], font=("Segoe UI", 10))
-        style.configure("Muted.Panel.TLabel", background=COLORS["surface"], foreground=COLORS["muted"], font=("Segoe UI", 9))
-        style.configure("Soft.TLabel", background=COLORS["surface_alt"], foreground=COLORS["ink"], font=("Segoe UI", 10))
-        style.configure("Metric.TLabel", background=COLORS["surface_alt"], foreground=COLORS["primary_dark"], font=("Segoe UI", 15, "bold"))
-        style.configure("TButton", font=("Segoe UI", 10, "bold"), padding=(14, 9))
-        style.configure("Primary.TButton", font=("Segoe UI", 10, "bold"), padding=(16, 10), foreground=COLORS["bg"], background=COLORS["primary"], bordercolor=COLORS["primary"])
-        style.map("Primary.TButton", background=[("active", COLORS["primary_dark"])], foreground=[("active", COLORS["bg"])])
-        style.configure("Ghost.TButton", font=("Segoe UI", 10, "bold"), padding=(12, 8), foreground=COLORS["primary_dark"], background=COLORS["surface"], bordercolor=COLORS["line"])
-        style.map("Ghost.TButton", background=[("active", COLORS["surface_alt"])], foreground=[("active", COLORS["accent"])])
-        style.configure("TCombobox", padding=(8, 6))
-        style.configure("TNotebook", background=COLORS["bg"], borderwidth=0)
-        style.configure("TNotebook.Tab", font=("Segoe UI", 10, "bold"), padding=(18, 10))
-        style.configure("TEntry", padding=(8, 6))
+        style.theme_use('clam')
+        style.configure('TFrame', background=COLORS['bg'])
+        style.configure('Panel.TFrame', background=COLORS['surface'], borderwidth=1, relief='solid')
+        style.configure('Soft.TFrame', background=COLORS['surface_alt'])
+        style.configure('TLabel', background=COLORS['bg'], foreground=COLORS['ink'], font=('Segoe UI', 10))
+        style.configure('Title.TLabel', background=COLORS['bg'], foreground=COLORS['ink'], font=('Segoe UI', 22, 'bold'))
+        style.configure('Hero.TLabel', background=COLORS['surface'], foreground=COLORS['ink'], font=('Segoe UI', 24, 'bold'))
+        style.configure('Subtitle.TLabel', background=COLORS['bg'], foreground=COLORS['muted'], font=('Segoe UI', 10))
+        style.configure('Panel.TLabel', background=COLORS['surface'], foreground=COLORS['ink'], font=('Segoe UI', 10))
+        style.configure('Muted.Panel.TLabel', background=COLORS['surface'], foreground=COLORS['muted'], font=('Segoe UI', 9))
+        style.configure('Soft.TLabel', background=COLORS['surface_alt'], foreground=COLORS['ink'], font=('Segoe UI', 10))
+        style.configure('Metric.TLabel', background=COLORS['surface_alt'], foreground=COLORS['primary_dark'], font=('Segoe UI', 15, 'bold'))
+        style.configure('TButton', font=('Segoe UI', 10, 'bold'), padding=(14, 9))
+        style.configure('Primary.TButton', font=('Segoe UI', 10, 'bold'), padding=(16, 10), foreground=COLORS['bg'], background=COLORS['primary'], bordercolor=COLORS['primary'])
+        style.map('Primary.TButton', background=[('active', COLORS['primary_dark'])], foreground=[('active', COLORS['bg'])])
+        style.configure('Ghost.TButton', font=('Segoe UI', 10, 'bold'), padding=(12, 8), foreground=COLORS['primary_dark'], background=COLORS['surface'], bordercolor=COLORS['line'])
+        style.map('Ghost.TButton', background=[('active', COLORS['surface_alt'])], foreground=[('active', COLORS['accent'])])
+        style.configure('TCombobox', padding=(8, 6))
+        style.configure('TNotebook', background=COLORS['bg'], borderwidth=0)
+        style.configure('TNotebook.Tab', font=('Segoe UI', 10, 'bold'), padding=(18, 10))
+        style.configure('TEntry', padding=(8, 6))
 
     def _reset_images(self):
         self._image_refs = []
@@ -444,9 +342,16 @@ class RecommendationDesktopApp(tk.Tk):
         return None
 
     def _clear_window(self):
+        self._keep_full_screen()
         self._reset_images()
         for widget in self.winfo_children():
             widget.destroy()
+
+    def _keep_full_screen(self):
+        try:
+            self.state('zoomed')
+        except tk.TclError:
+            self.attributes('-zoomed', True)
 
     @staticmethod
     def _normalize_username(username):
@@ -502,14 +407,179 @@ class RecommendationDesktopApp(tk.Tk):
             0,
             {
                 "type": analysis_type,
-                "label": label or "Completed",
+                "label": label,
                 "score": score,
                 "date": datetime.now().strftime("%b %d, %Y"),
-                "timestamp": datetime.now().isoformat(timespec="seconds"),
+                "timestamp": datetime.now().isoformat(),
             },
         )
-        del history[25:]
-        self._save_users(users)
+        try:
+            self._save_users(users)
+        except OSError:
+            pass
+
+    @staticmethod
+    def _draw_round_rect(canvas, x1, y1, x2, y2, radius, **kwargs):
+        points = [
+            x1 + radius, y1, x2 - radius, y1, x2, y1, x2, y1 + radius,
+            x2, y2 - radius, x2, y2, x2 - radius, y2, x1 + radius, y2,
+            x1, y2, x1, y2 - radius, x1, y1 + radius, x1, y1,
+        ]
+        return canvas.create_polygon(points, smooth=True, **kwargs)
+
+    def _draw_sidebar(self, canvas, w, h, active_tab=None):
+        # Base reference size 1536x1024
+        ref_w, ref_h = 1536, 1024
+        scale = min(w / ref_w, h / ref_h)
+        sidebar_w = int(315 * scale)
+        
+        # Sidebar background
+        canvas.create_rectangle(0, 0, sidebar_w, h, fill="#050505", outline="")
+        
+        # Logo (Woman Profile)
+        logo_path = UI_ASSET_DIR / "custom_profile_icon.png"
+        if not logo_path.exists():
+            logo_path = UI_ASSET_DIR / "sidebar_logo.png"
+            
+        logo_size = int(180 * scale)
+        logo_y = int(40 * scale)
+        if logo_path.exists():
+            img = self._load_photo(logo_path, (logo_size, logo_size))
+            if img:
+                canvas.create_image(sidebar_w // 2, logo_y + logo_size // 2, image=img)
+        
+        # Branding Text
+        brand_y = logo_y + logo_size + int(24 * scale)
+        canvas.create_text(sidebar_w // 2, brand_y, text="Glow vth Flow", font=("Georgia", int(28 * scale), "bold"), fill="#f1c34e")
+        canvas.create_text(sidebar_w // 2, brand_y + int(42 * scale), text="Recommendation System", font=("Segoe UI", int(14 * scale)), fill="#d9c698")
+        
+        # Golden Divider
+        div_y = brand_y + int(80 * scale)
+        canvas.create_line(int(40 * scale), div_y, sidebar_w - int(40 * scale), div_y, fill="#9f7a26", width=1)
+        
+        # Navigation items
+        items = [
+            ("Dashboard", "dashboard", "⌂"),
+            ("Skin Analysis", "sidebar_skin", "☺"),
+            ("Hair Analysis", "sidebar_hair", "🌿"),
+            ("History Reports", "history", "📋"),
+            ("Profile", "profile", "👤"),
+            ("Logout", "logout", "↪")
+        ]
+        
+        nav_y = div_y + int(35 * scale)
+        item_h = int(62 * scale)
+        hitboxes = {}
+        
+        for i, (label, key, icon) in enumerate(items):
+            y = nav_y + i * item_h
+            rect = (int(15 * scale), y, sidebar_w - int(15 * scale), y + item_h)
+            hitboxes[key] = rect
+            
+            is_active = (key == active_tab)
+            if is_active:
+                self._draw_round_rect(canvas, rect[0], rect[1], rect[2], rect[3], radius=10, fill="#1a1710", outline="#f1c34e")
+            
+            # Icon and Text
+            canvas.create_text(int(55 * scale), y + item_h // 2, text=icon, font=("Segoe UI", int(22 * scale)), fill="#f1c34e")
+            canvas.create_text(int(95 * scale), y + item_h // 2, text=label, font=("Segoe UI", int(18 * scale)), 
+                               fill="#f1c34e" if is_active else "#ffffff", anchor="w")
+            
+        # Bottom Mortar & Pestle
+        bottom_path = UI_ASSET_DIR / "sidebar_bottom.png"
+        if bottom_path.exists():
+            img_w = sidebar_w
+            img_h = int(240 * scale)
+            img = self._load_photo(bottom_path, (img_w, img_h))
+            if img:
+                canvas.create_image(sidebar_w // 2, h - img_h // 2, image=img)
+                
+        return hitboxes
+
+    def _show_settings_page(self):
+        messagebox.showinfo("Settings", "Account settings and preferences coming soon!")
+
+    @staticmethod
+    def _format_missing_fields(fields):
+        if len(fields) == 1:
+            return fields[0]
+        if len(fields) == 2:
+            return f"{fields[0]} and {fields[1]}"
+        return f"{', '.join(fields[:-1])}, and {fields[-1]}"
+
+    def _build_intro_page(self):
+        self._clear_window()
+        self.current_user = None
+
+        canvas = tk.Canvas(self, highlightthickness=0, bg="#050505")
+        canvas.pack(fill="both", expand=True)
+        intro_path = UI_ASSET_DIR / "intro_start_page.jpeg"
+        reference_size = (1280, 731)
+        canvas._intro_hitboxes = {}
+
+        def _ref_rect(w, h, rect):
+            src_w, src_h = reference_size
+            scale = min(w / src_w, h / src_h)
+            render_w = src_w * scale
+            render_h = src_h * scale
+            offset_x = (w - render_w) / 2
+            offset_y = (h - render_h) / 2
+            x1, y1, x2, y2 = rect
+            return (
+                offset_x + x1 * scale,
+                offset_y + y1 * scale,
+                offset_x + x2 * scale,
+                offset_y + y2 * scale,
+            )
+
+        def _inside(rect, x, y):
+            x1, y1, x2, y2 = rect
+            return x1 <= x <= x2 and y1 <= y <= y2
+
+        def _on_click(event):
+            start_box = getattr(canvas, "_intro_hitboxes", {}).get("start")
+            if start_box and _inside(start_box, event.x, event.y):
+                self._build_home_page()
+
+        def _on_motion(event):
+            start_box = getattr(canvas, "_intro_hitboxes", {}).get("start")
+            canvas.configure(cursor="hand2" if start_box and _inside(start_box, event.x, event.y) else "")
+
+        def _on_resize(event):
+            canvas.delete("all")
+            w, h = event.width, event.height
+            canvas.create_rectangle(0, 0, w, h, fill="#050505", outline="")
+
+            if Image is not None and ImageTk is not None and intro_path.exists():
+                try:
+                    from PIL import ImageFilter, ImageOps
+                    source = Image.open(intro_path).convert("RGB")
+                    resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
+
+                    bg_canvas = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
+                    bg_canvas = bg_canvas.filter(ImageFilter.GaussianBlur(12))
+                    bg_overlay = Image.new("RGB", bg_canvas.size, "#030302")
+                    bg_canvas = Image.blend(bg_canvas, bg_overlay, 0.62)
+
+                    page_image = source.copy()
+                    page_image.thumbnail((max(w, 1), max(h, 1)), resample)
+                    offset = ((max(w, 1) - page_image.width) // 2, (max(h, 1) - page_image.height) // 2)
+
+                    bg_canvas.paste(page_image, offset)
+                    self._intro_start_photo = ImageTk.PhotoImage(bg_canvas)
+                    canvas.create_image(0, 0, image=self._intro_start_photo, anchor="nw")
+                except Exception:
+                    canvas.create_text(w / 2, h / 2, text="HerbalSense", font=("Georgia", 42, "bold"), fill="#f1c34e", anchor="center")
+            else:
+                canvas.create_text(w / 2, h / 2, text="HerbalSense", font=("Georgia", 42, "bold"), fill="#f1c34e", anchor="center")
+
+            canvas._intro_hitboxes = {
+                "start": _ref_rect(w, h, (430, 590, 850, 690)),
+            }
+
+        canvas.bind("<Button-1>", _on_click)
+        canvas.bind("<Motion>", _on_motion)
+        canvas.bind("<Configure>", _on_resize)
 
     def _build_home_page(self):
         self._clear_window()
@@ -544,8 +614,10 @@ class RecommendationDesktopApp(tk.Tk):
             boxes = getattr(canvas, "_home_hitboxes", {})
             if "login" in boxes and _inside(boxes["login"], event.x, event.y):
                 self._build_login_page()
-            elif "register" in boxes and _inside(boxes["register"], event.x, event.y):
+            elif _inside(boxes.get("register", (0, 0, 0, 0)), event.x, event.y):
                 self._build_register_page()
+            elif _inside(boxes.get("admin", (0, 0, 0, 0)), event.x, event.y):
+                self._build_admin_login_page()
 
         canvas.bind("<Button-1>", _on_canvas_click)
 
@@ -561,17 +633,17 @@ class RecommendationDesktopApp(tk.Tk):
                     resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
                     source = Image.open(start_page_path).convert("RGB")
 
-                    bg_image = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
-                    bg_image = bg_image.filter(ImageFilter.GaussianBlur(12))
-                    bg_overlay = Image.new("RGB", bg_image.size, "#030302")
-                    bg_image = Image.blend(bg_image, bg_overlay, 0.62)
+                    bg_canvas = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
+                    bg_canvas = bg_canvas.filter(ImageFilter.GaussianBlur(12))
+                    bg_overlay = Image.new("RGB", bg_canvas.size, "#030302")
+                    bg_canvas = Image.blend(bg_canvas, bg_overlay, 0.62)
 
                     page_image = source.copy()
                     page_image.thumbnail((max(w, 1), max(h, 1)), resample)
                     offset = ((max(w, 1) - page_image.width) // 2, (max(h, 1) - page_image.height) // 2)
-                    bg_image.paste(page_image, offset)
+                    bg_canvas.paste(page_image, offset)
 
-                    self._home_start_photo = ImageTk.PhotoImage(bg_image)
+                    self._home_start_photo = ImageTk.PhotoImage(bg_canvas)
                     canvas.create_image(0, 0, image=self._home_start_photo, anchor="nw")
                 except Exception:
                     self._home_start_photo = None
@@ -580,45 +652,206 @@ class RecommendationDesktopApp(tk.Tk):
                 canvas.create_text(w / 2, h / 2, text="Glow vth Flow", font=("Georgia", 42, "bold"), fill="#f1c34e", anchor="center")
 
             canvas._home_hitboxes = {
-                "login": _ref_rect(w, h, (252, 1050, 772, 1155)),
-                "register": _ref_rect(w, h, (252, 1185, 772, 1288)),
+                "login": _ref_rect(w, h, (300, 1080, 720, 1180)),
+                "register": _ref_rect(w, h, (300, 1220, 720, 1320)),
+                "admin": _ref_rect(w, h, (300, 1360, 720, 1460)),
             }
+            
+            # Draw Admin Access Button
+            ax1, ay1, ax2, ay2 = canvas._home_hitboxes["admin"]
+            scale = min(w/1024, h/1536)
+            self._draw_round_rect(canvas, ax1, ay1, ax2, ay2, radius=int(10 * scale), fill="#1a1710", outline="#9f7a26", width=1)
+            canvas.create_text((ax1 + ax2)/2, (ay1 + ay2)/2, text="Admin Access Portal", font=("Georgia", int(20 * scale), "bold"), fill="#f1c34e", anchor="center")
             canvas.configure(cursor="hand2")
 
         canvas.bind("<Configure>", _on_resize)
 
-    def _build_admin_page(self):
+    def _build_admin_login_page(self):
         self._clear_window()
-        page = tk.Frame(self, bg="#050505")
-        page.pack(fill="both", expand=True)
+        w, h = self.winfo_width(), self.winfo_height()
+        if w < 100: w, h = 1120, 896
+        
+        canvas = tk.Canvas(self, bg="#050505", highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
+        
+        bg_path = UI_ASSET_DIR / "login_background.png"
+        if bg_path.exists():
+            bg_photo = self._load_photo(bg_path, (w, h), crop=True)
+            if bg_photo:
+                canvas.create_image(0, 0, image=bg_photo, anchor="nw")
+                canvas.bg_photo = bg_photo
 
-        card = tk.Frame(page, bg="#0c0c0c", highlightbackground="#9f7a26", highlightthickness=1, padx=44, pady=36)
-        card.place(relx=0.5, rely=0.5, anchor="center", relwidth=0.68, relheight=0.48)
+        frame_w, frame_h = 500, 480
+        frame = tk.Frame(self, bg="#0c0c0c", padx=40, pady=40)
+        canvas.create_window(w/2, h/2, window=frame, width=frame_w, height=frame_h, anchor="center")
+        
+        tk.Label(frame, text="Glow Vth Flow", bg="#0c0c0c", fg="#f1c34e", font=("Georgia", 16, "bold")).pack(pady=(0, 10))
+        tk.Label(frame, text="Admin Portal", bg="#0c0c0c", fg="#ffffff", font=("Georgia", 28, "bold")).pack(pady=(0, 30))
+        
+        tk.Label(frame, text="Username", bg="#0c0c0c", fg="#8e867c", font=("Segoe UI", 12)).pack(anchor="w")
+        user_entry = tk.Entry(frame, bg="#111111", fg="#ffffff", insertbackground="#f1c34e", relief="solid", bd=1, font=("Segoe UI", 14))
+        user_entry.pack(fill="x", pady=(5, 20), ipady=8)
+        
+        tk.Label(frame, text="Password", bg="#0c0c0c", fg="#8e867c", font=("Segoe UI", 12)).pack(anchor="w")
+        pass_entry = tk.Entry(frame, show="*", bg="#111111", fg="#ffffff", insertbackground="#f1c34e", relief="solid", bd=1, font=("Segoe UI", 14))
+        pass_entry.pack(fill="x", pady=(5, 30), ipady=8)
+        
+        def attempt_login():
+            if user_entry.get() == "govindaya" and pass_entry.get() == "govindaya":
+                self._build_admin_page()
+            else:
+                messagebox.showerror("Access Denied", "Invalid administrator credentials.")
+        
+        tk.Button(frame, text="Login to Admin Panel", command=attempt_login, bg="#d9a63a", fg="#111111", font=("Segoe UI", 12, "bold"), pady=10, cursor="hand2", relief="flat").pack(fill="x", pady=(0, 10))
+        tk.Button(frame, text="Cancel", command=self._build_home_page, bg="#0c0c0c", fg="#8e867c", font=("Segoe UI", 11), pady=5, cursor="hand2", relief="flat").pack(fill="x")
 
-        tk.Label(card, text="glow vth flow", bg="#0c0c0c", fg="#f1c34e", font=("Georgia", 24, "bold")).pack(anchor="w")
-        tk.Label(card, text="Admin", bg="#0c0c0c", fg="#ffffff", font=("Georgia", 42, "bold")).pack(anchor="w", pady=(18, 6))
-        tk.Label(
-            card,
-            text="Admin panel access can be connected here for managing users, reports, and datasets.",
-            bg="#0c0c0c",
-            fg="#d8d0c6",
-            font=("Segoe UI", 14),
-            wraplength=620,
-            justify="left",
-        ).pack(anchor="w", pady=(0, 24))
-        tk.Button(
-            card,
-            text="Back to Home",
-            command=self._build_home_page,
-            bg="#d9a63a",
-            fg="#111111",
-            activebackground="#f1c34e",
-            relief="flat",
-            padx=24,
-            pady=10,
-            cursor="hand2",
-            font=("Georgia", 13, "bold"),
-        ).pack(anchor="w")
+    def _build_admin_page(self, active_tab="users"):
+        self._clear_window()
+        
+        # Admin Sidebar + Main Area layout
+        canvas = tk.Canvas(self, bg="#050505", highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
+
+        def _on_resize(event):
+            canvas.delete("all")
+            w, h = event.width, event.height
+            
+            # Sidebar
+            sidebar_w = 315
+            canvas.create_rectangle(0, 0, sidebar_w, h, fill="#0c0c0c", outline="")
+            
+            # Logo/Branding
+            canvas.create_text(sidebar_w/2, 60, text="Glow Vth Flow", font=("Georgia", 28, "bold"), fill="#f1c34e", anchor="center")
+            canvas.create_text(sidebar_w/2, 100, text="ADMIN PANEL", font=("Segoe UI", 12, "bold"), fill="#8e867c", anchor="center")
+
+            admin_tabs = [
+                ("users", "User Management"),
+                ("remedies_skin", "Skin Remedies"),
+                ("remedies_hair", "Hair Remedies"),
+                ("ai_training", "AI Training Hub"),
+                ("back", "<- Back to App"),
+            ]
+            
+            tab_y = 180
+            hitboxes = {}
+            for key, label in admin_tabs:
+                is_active = (key == active_tab)
+                bg_color = "#1a1714" if is_active else ""
+                text_color = "#f1c34e" if is_active else "#d8d0c6"
+                
+                if bg_color:
+                    canvas.create_rectangle(20, tab_y - 20, sidebar_w - 20, tab_y + 30, fill=bg_color, outline="#3d3329", width=1)
+                
+                canvas.create_text(50, tab_y + 5, text=label, font=("Segoe UI", 14, "bold" if is_active else "normal"), fill=text_color, anchor="w")
+                hitboxes[key] = (0, tab_y - 20, sidebar_w, tab_y + 30)
+                tab_y += 70
+
+            canvas._admin_hitboxes = hitboxes
+            
+            # Main Content Area
+            content_x = sidebar_w + 50
+            if active_tab == "users":
+                self._render_admin_users(canvas, content_x, 60, w - content_x - 50)
+            elif active_tab == "remedies_skin":
+                self._render_admin_remedies(canvas, "skin", content_x, 60, w - content_x - 50)
+            elif active_tab == "remedies_hair":
+                self._render_admin_remedies(canvas, "hair", content_x, 60, w - content_x - 50)
+            elif active_tab == "ai_training":
+                self._render_admin_ai(canvas, content_x, 60)
+
+        def _handle_click(event):
+            hitboxes = getattr(canvas, "_admin_hitboxes", {})
+            for key, rect in hitboxes.items():
+                if rect[0] <= event.x <= rect[2] and rect[1] <= event.y <= rect[3]:
+                    if key == "back": self._build_home_page()
+                    else: self._build_admin_page(active_tab=key)
+                    return
+
+        canvas.bind("<Configure>", _on_resize)
+        canvas.bind("<Button-1>", _handle_click)
+
+    def _render_admin_users(self, canvas, x, y, width):
+        canvas.create_text(x, y, text="User Management", font=("Georgia", 32, "bold"), fill="#ffffff", anchor="nw")
+        canvas.create_text(x, y + 55, text="Monitor registered accounts and user activity.", font=("Segoe UI", 14), fill="#d8d0c6", anchor="nw")
+        
+        users = self._load_users()
+        row_y = y + 120
+        
+        # Headers
+        canvas.create_text(x, row_y, text="Full Name", font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+        canvas.create_text(x + 200, row_y, text="Username", font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+        canvas.create_text(x + 350, row_y, text="Email", font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+        canvas.create_text(x + 550, row_y, text="Joined", font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+        
+        row_y += 40
+        canvas.create_line(x, row_y, x + width, row_y, fill="#3d3329")
+        row_y += 20
+        
+        for username, data in list(users.items())[:15]: # Show first 15 for now
+            canvas.create_text(x, row_y, text=data.get("full_name", "N/A"), font=("Segoe UI", 11), fill="#ffffff", anchor="nw")
+            canvas.create_text(x + 200, row_y, text=username, font=("Segoe UI", 11), fill="#d8d0c6", anchor="nw")
+            canvas.create_text(x + 350, row_y, text=data.get("email", "N/A"), font=("Segoe UI", 11), fill="#d8d0c6", anchor="nw")
+            canvas.create_text(x + 550, row_y, text=data.get("created_at", "N/A")[:10], font=("Segoe UI", 11), fill="#d8d0c6", anchor="nw")
+            row_y += 35
+
+    def _render_admin_remedies(self, canvas, kind, x, y, width):
+        title = f"{kind.capitalize()} Remedy Management"
+        canvas.create_text(x, y, text=title, font=("Georgia", 32, "bold"), fill="#ffffff", anchor="nw")
+        
+        from backend.recommendation_models import HAIR_DATASET_PATH, SKIN_DATASET_PATH
+        path = HAIR_DATASET_PATH if kind == "hair" else SKIN_DATASET_PATH
+        
+        import csv
+        remedies = []
+        if path.exists():
+            with open(path, mode='r', encoding='utf-8') as f:
+                remedies = list(csv.DictReader(f))
+        
+        row_y = y + 120
+        canvas.create_text(x, row_y, text=f"Total Remedies in Dataset: {len(remedies)}", font=("Segoe UI", 14, "bold"), fill="#f1c34e", anchor="nw")
+        
+        # Display some remedies
+        row_y += 50
+        headers = ["Code", "Main Concern", "Recommended Remedy"]
+        offsets = [0, 80, 250]
+        for h, off in zip(headers, offsets):
+            canvas.create_text(x + off, row_y, text=h, font=("Segoe UI", 11, "bold"), fill="#8e867c", anchor="nw")
+        
+        row_y += 30
+        for r in remedies[:10]:
+            canvas.create_text(x, row_y, text=r.get("remedy_code", ""), font=("Segoe UI", 10), fill="#ffffff", anchor="nw")
+            canvas.create_text(x + 80, row_y, text=r.get("main_concern", "")[:25], font=("Segoe UI", 10), fill="#d8d0c6", anchor="nw")
+            canvas.create_text(x + 250, row_y, text=r.get("recommended_remedy", r.get("remedy", ""))[:60], font=("Segoe UI", 10), fill="#d8d0c6", anchor="nw")
+            row_y += 25
+            
+        # Add Remedy Button (UI Placeholder)
+        btn_y = row_y + 40
+        btn = tk.Button(self, text=f"+ Add New {kind.capitalize()} Remedy", bg="#d9a63a", fg="#111111", font=("Segoe UI", 11, "bold"), padx=20, pady=8, relief="flat")
+        canvas.create_window(x, btn_y, window=btn, anchor="nw")
+
+    def _render_admin_ai(self, canvas, x, y):
+        canvas.create_text(x, y, text="AI Training Hub", font=("Georgia", 32, "bold"), fill="#ffffff", anchor="nw")
+        canvas.create_text(x, y + 55, text="Synchronize datasets and retrain the recommendation engine.", font=("Segoe UI", 14), fill="#d8d0c6", anchor="nw")
+        
+        info_y = y + 150
+        info_text = (
+            "Training the model will re-read all CSV datasets and rebuild the\n"
+            "Random Forest classifiers for both Skin and Hair recommendations.\n\n"
+            "Status: Engine Ready\n"
+            "Last Sync: Just now"
+        )
+        canvas.create_text(x, info_y, text=info_text, font=("Segoe UI", 13), fill="#ffffff", anchor="nw")
+        
+        def start_training():
+            try:
+                from backend.recommendation_models import load_models
+                self.hair_model, self.skin_model = load_models()
+                messagebox.showinfo("AI Training", "Recommendation models have been successfully retrained and updated!")
+            except Exception as e:
+                messagebox.showerror("Training Error", f"Failed to retrain models: {e}")
+
+        train_btn = tk.Button(self, text="Retrain AI Models Now", command=start_training, bg="#f1c34e", fg="#111111", font=("Georgia", 14, "bold"), padx=40, pady=15, relief="flat", cursor="hand2")
+        canvas.create_window(x, info_y + 180, window=train_btn, anchor="nw")
 
     def _load_icon(self, name, size=(30, 30)):
         if not hasattr(self, '_icon_cache'):
@@ -684,6 +917,12 @@ class RecommendationDesktopApp(tk.Tk):
         )
         self.username_var.set(username_placeholder)
         self.password_var.set(password_placeholder)
+        
+        self.show_login_pw = False
+        def _toggle_login_pw():
+            if self._login_password_placeholder: return
+            self.show_login_pw = not self.show_login_pw
+            p_entry.configure(show="" if self.show_login_pw else "*")
 
         def _focus_user(e=None):
             if self._login_username_placeholder:
@@ -754,8 +993,21 @@ class RecommendationDesktopApp(tk.Tk):
             elif "signup" in boxes and _inside(boxes["signup"], event.x, event.y):
                 _on_register()
             elif "forgot" in boxes and _inside(boxes["forgot"], event.x, event.y):
-                messagebox.showinfo("Forgot Password", "Please create a new account or contact the project admin.")
+                self._build_forgot_password_page()
+            elif "eye" in boxes and _inside(boxes["eye"], event.x, event.y):
+                _toggle_login_pw()
+            elif "continue_leaf" in boxes and _inside(boxes["continue_leaf"], event.x, event.y):
+                messagebox.showinfo("Social Login", "Social login integration is coming soon!")
 
+        def _on_motion(event):
+            boxes = getattr(canvas, "_login_hitboxes", {})
+            for rect in boxes.values():
+                if _inside(rect, event.x, event.y):
+                    canvas.configure(cursor="hand2")
+                    return
+            canvas.configure(cursor="")
+
+        canvas.bind("<Motion>", _on_motion)
         canvas.bind("<Button-1>", _on_canvas_click)
 
         def _on_resize(event):
@@ -764,15 +1016,27 @@ class RecommendationDesktopApp(tk.Tk):
 
             if Image is not None and ImageTk is not None and reference_path.exists():
                 try:
-                    from PIL import ImageOps
-
-                    bg_image = Image.open(reference_path).convert("RGB")
+                    from PIL import ImageFilter, ImageOps
+                    source = Image.open(reference_path).convert("RGB")
                     resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
-                    bg_image.thumbnail((max(w, 1), max(h, 1)), resample)
-                    bg_canvas = Image.new("RGB", (max(w, 1), max(h, 1)), "#0b0b0b")
-                    bg_offset = ((max(w, 1) - bg_image.width) // 2, (max(h, 1) - bg_image.height) // 2)
-                    bg_canvas.paste(bg_image, bg_offset)
-                    bg_photo = ImageTk.PhotoImage(bg_canvas)
+
+                    bg_image = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
+                    bg_image = bg_image.filter(ImageFilter.GaussianBlur(12))
+                    bg_overlay = Image.new("RGB", bg_image.size, "#030302")
+                    bg_image = Image.blend(bg_image, bg_overlay, 0.62)
+
+                    page_image = source.copy()
+                    
+                    # Mask out Remember Me option directly on image
+                    from PIL import ImageDraw
+                    draw = ImageDraw.Draw(page_image)
+                    draw.rectangle([700, 580, 930, 620], fill="#0c0c0c")
+                    
+                    page_image.thumbnail((max(w, 1), max(h, 1)), resample)
+                    offset = ((max(w, 1) - page_image.width) // 2, (max(h, 1) - page_image.height) // 2)
+                    bg_image.paste(page_image, offset)
+
+                    bg_photo = ImageTk.PhotoImage(bg_image)
                     canvas.bg_photo = bg_photo
                     canvas.create_image(0, 0, image=bg_photo, anchor="nw")
                 except Exception:
@@ -790,13 +1054,23 @@ class RecommendationDesktopApp(tk.Tk):
                 "login": login_box,
                 "signup": signup_box,
                 "forgot": forgot_box,
+                "eye": _ref_rect(w, h, (1125, 503, 1185, 537)),
+                "continue_leaf": _ref_rect(w, h, (952, 787, 1009, 839)),
             }
+            
+            # Mask out "Remember Me" option
+            remember_me_mask = _ref_rect(w, h, (745, 580, 930, 620))
+            canvas.create_rectangle(
+                *remember_me_mask,
+                fill="#0c0c0c",
+                outline="#0c0c0c"
+            )
 
             user_h = max(24, int(user_box[3] - user_box[1]))
             pass_h = max(24, int(pass_box[3] - pass_box[1]))
             font_size = max(10, min(18, int(user_h * 0.55)))
-            u_entry.configure(font=("Georgia", font_size), bg=entry_bg)
-            p_entry.configure(font=("Georgia", font_size), bg=entry_bg)
+            u_entry.configure(font=("Georgia", font_size), bg="#181a19")
+            p_entry.configure(font=("Georgia", font_size), bg="#181a19")
             canvas.create_window(
                 user_box[0],
                 (user_box[1] + user_box[3]) / 2,
@@ -831,6 +1105,19 @@ class RecommendationDesktopApp(tk.Tk):
         self.reg_conf_var = tk.StringVar()
         self.reg_dob_var = tk.StringVar()
         self.reg_gender_var = tk.StringVar()
+        
+        self.show_pw1 = False
+        self.show_pw2 = False
+        
+        def _toggle_pw1():
+            if field_state["password"]: return
+            self.show_pw1 = not self.show_pw1
+            pw_entry.configure(show="" if self.show_pw1 else "*")
+
+        def _toggle_pw2():
+            if field_state["confirm"]: return
+            self.show_pw2 = not self.show_pw2
+            cp_entry.configure(show="" if self.show_pw2 else "*")
 
         placeholder_fg = "#c8c0b8"
         entry_fg = "#f5f0e8"
@@ -959,28 +1246,51 @@ class RecommendationDesktopApp(tk.Tk):
                 _on_register()
             elif "login" in boxes and _inside(boxes["login"], event.x, event.y):
                 _on_login()
+            elif "eye1" in boxes and _inside(boxes["eye1"], event.x, event.y):
+                _toggle_pw1()
+            elif "eye2" in boxes and _inside(boxes["eye2"], event.x, event.y):
+                _toggle_pw2()
 
+        def _on_motion(event):
+            boxes = getattr(canvas, "_register_hitboxes", {})
+            for rect in boxes.values():
+                if _inside(rect, event.x, event.y):
+                    canvas.configure(cursor="hand2")
+                    return
+            canvas.configure(cursor="")
+
+        canvas.bind("<Motion>", _on_motion)
         canvas.bind("<Button-1>", _on_canvas_click)
 
         def _on_resize(event):
             canvas.delete("all")
             w, h = event.width, event.height
+            canvas.create_rectangle(0, 0, w, h, fill="#050505", outline="")
 
             if Image is not None and ImageTk is not None and reference_path.exists():
                 try:
-                    bg_image = Image.open(reference_path).convert("RGB")
+                    from PIL import ImageFilter, ImageOps
+                    source = Image.open(reference_path).convert("RGB")
                     resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
-                    bg_image.thumbnail((max(w, 1), max(h, 1)), resample)
-                    bg_canvas = Image.new("RGB", (max(w, 1), max(h, 1)), "#0b0b0b")
-                    bg_offset = ((max(w, 1) - bg_image.width) // 2, (max(h, 1) - bg_image.height) // 2)
-                    bg_canvas.paste(bg_image, bg_offset)
-                    bg_photo = ImageTk.PhotoImage(bg_canvas)
-                    canvas.bg_photo = bg_photo
+
+                    bg_image = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
+                    bg_image = bg_image.filter(ImageFilter.GaussianBlur(12))
+                    bg_overlay = Image.new("RGB", bg_image.size, "#030302")
+                    bg_image = Image.blend(bg_image, bg_overlay, 0.62)
+
+                    page_image = source.copy()
+                    page_image.thumbnail((max(w, 1), max(h, 1)), resample)
+
+                    offset_x = (w - page_image.width) // 2
+                    offset_y = (h - page_image.height) // 2
+
+                    bg_image.paste(page_image, (offset_x, offset_y))
+
+                    bg_photo = ImageTk.PhotoImage(bg_image)
+                    canvas.register_bg_photo = bg_photo
                     canvas.create_image(0, 0, image=bg_photo, anchor="nw")
                 except Exception:
                     canvas.configure(bg="#0d0d0d")
-            else:
-                canvas.configure(bg="#0d0d0d")
 
             full_name_box = _ref_rect(w, h, (648, 352, 833, 382))
             username_box = _ref_rect(w, h, (914, 352, 1104, 382))
@@ -998,6 +1308,8 @@ class RecommendationDesktopApp(tk.Tk):
             canvas._register_hitboxes = {
                 "register": register_box,
                 "login": login_box,
+                "eye1": _ref_rect(w, h, (1048, 613, 1088, 643)),
+                "eye2": _ref_rect(w, h, (1048, 699, 1088, 729)),
             }
 
             row_h = max(24, int(full_name_box[3] - full_name_box[1]))
@@ -1084,8 +1396,37 @@ class RecommendationDesktopApp(tk.Tk):
         date_of_birth = str(date_of_birth or "").strip()
         gender = str(gender or "").strip()
 
-        if not full_name or not username_key or not password:
-            messagebox.showwarning("Missing details", "Please enter full name, username, and password.")
+        missing_fields = []
+        if not full_name:
+            missing_fields.append("Full Name")
+        if not username_key:
+            missing_fields.append("Username")
+        if not email:
+            missing_fields.append("Email Address")
+        if not phone:
+            missing_fields.append("Phone Number")
+        if not password:
+            missing_fields.append("Password")
+        if not confirm_password:
+            missing_fields.append("Confirm Password")
+
+        if missing_fields:
+            messagebox.showwarning(
+                "Missing details",
+                f"Please enter {self._format_missing_fields(missing_fields)}.",
+            )
+            return
+
+        # Email validation
+        import re
+        email_regex = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+        if not re.match(email_regex, email):
+            messagebox.showwarning("Invalid Email", "Please enter a valid email address.")
+            return
+
+        # Phone validation
+        if not phone.isdigit() or len(phone) != 10:
+            messagebox.showwarning("Invalid Phone", "Phone number must be exactly 10 digits.")
             return
 
         if password != confirm_password:
@@ -1101,6 +1442,7 @@ class RecommendationDesktopApp(tk.Tk):
             messagebox.showwarning("Account exists", "This username is already registered.")
             return
 
+        import secrets
         salt = secrets.token_hex(16)
         users[username_key] = {
             "full_name": full_name,
@@ -1123,15 +1465,202 @@ class RecommendationDesktopApp(tk.Tk):
         messagebox.showinfo("Registered", "Account created successfully. Please login.")
         self._build_login_page()
 
+
+    def _build_forgot_password_page(self):
+        self._clear_window()
+        self.current_user = None
+
+        canvas = tk.Canvas(self, highlightthickness=0, bg="#0d0d0d")
+        canvas.pack(fill="both", expand=True)
+
+        self.forgot_email_var = tk.StringVar()
+        self.forgot_phone_var = tk.StringVar()
+        self.forgot_pass_var = tk.StringVar()
+        self.forgot_conf_var = tk.StringVar()
+
+        placeholder_fg = "#c8c0b8"
+        entry_fg = "#f5f0e8"
+        entry_bg = "#111111"
+        
+        field_state = {
+            "email": True,
+            "phone": True,
+            "password": True,
+            "confirm": True,
+        }
+
+        def _make_entry(var, placeholder, key, show_password=False):
+            entry = tk.Entry(
+                self,
+                textvariable=var,
+                font=("Georgia", 14),
+                bg=entry_bg,
+                fg=placeholder_fg,
+                insertbackground="#f4bd4f",
+                bd=0,
+                highlightthickness=0,
+                relief="flat",
+            )
+            var.set(placeholder)
+
+            def _focus(e=None):
+                if field_state[key]:
+                    var.set("")
+                    entry.configure(fg=entry_fg)
+                    if show_password:
+                        entry.configure(show="*")
+                    field_state[key] = False
+
+            def _blur(e=None):
+                if not var.get():
+                    entry.configure(fg=placeholder_fg, show="")
+                    var.set(placeholder)
+                    field_state[key] = True
+
+            entry.bind("<FocusIn>", _focus)
+            entry.bind("<FocusOut>", _blur)
+            return entry
+
+        email_entry = _make_entry(self.forgot_email_var, "Registered Email", "email")
+        phone_entry = _make_entry(self.forgot_phone_var, "Phone Number", "phone")
+        pw_entry = _make_entry(self.forgot_pass_var, "New Password", "password", show_password=True)
+        cp_entry = _make_entry(self.forgot_conf_var, "Confirm New Password", "confirm", show_password=True)
+
+        def _on_reset(e=None):
+            self._reset_password(
+                "" if field_state["email"] else self.forgot_email_var.get(),
+                "" if field_state["phone"] else self.forgot_phone_var.get(),
+                "" if field_state["password"] else self.forgot_pass_var.get(),
+                "" if field_state["confirm"] else self.forgot_conf_var.get(),
+            )
+
+        def _on_back(e=None):
+            self._build_login_page()
+
+        reference_path = UI_ASSET_DIR / "login_reference.png"
+        reference_size = (1402, 1122)
+        
+        def _on_resize(event):
+            canvas.delete("all")
+            w, h = event.width, event.height
+            
+            if Image is not None and ImageTk is not None and reference_path.exists():
+                try:
+                    from PIL import ImageFilter, ImageOps
+                    source = Image.open(reference_path).convert("RGB")
+                    resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
+                    bg_image = ImageOps.fit(source, (max(w, 1), max(h, 1)), method=resample, centering=(0.5, 0.5))
+                    bg_image = bg_image.filter(ImageFilter.GaussianBlur(12))
+                    bg_overlay = Image.new("RGB", bg_image.size, "#030302")
+                    bg_image = Image.blend(bg_image, bg_overlay, 0.7)
+                    bg_photo = ImageTk.PhotoImage(bg_image)
+                    canvas.forgot_bg_photo = bg_photo
+                    canvas.create_image(0, 0, image=bg_photo, anchor="nw")
+                except Exception:
+                    canvas.configure(bg="#0d0d0d")
+            
+            canvas.create_text(w/2, h/2 - 220, text="Reset Password", font=("Georgia", 32, "bold"), fill="#f1c34e")
+            
+            box_w = 400
+            box_h = 40
+            spacing = 60
+            start_y = h/2 - 120
+            
+            for i, entry in enumerate([email_entry, phone_entry, pw_entry, cp_entry]):
+                canvas.create_window(w/2, start_y + i*spacing, window=entry, width=box_w, height=box_h)
+            
+            reset_btn = tk.Button(self, text="RESET PASSWORD", command=_on_reset, bg="#d9a63a", fg="#111111", 
+                                 font=("Georgia", 14, "bold"), padx=40, pady=10, relief="flat", cursor="hand2")
+            canvas.create_window(w/2, start_y + 4*spacing + 20, window=reset_btn)
+            
+            back_btn = tk.Button(self, text="Back to Login", command=_on_back, bg="#111111", fg="#d9a63a", 
+                                font=("Georgia", 12), padx=20, pady=5, relief="flat", cursor="hand2", bd=1, highlightbackground="#d9a63a")
+            canvas.create_window(w/2, start_y + 5*spacing + 40, window=back_btn)
+
+        canvas.bind("<Configure>", _on_resize)
+
+    def _reset_password(self, email, phone, password, confirm_password):
+        email = str(email or "").strip()
+        phone = str(phone or "").strip()
+        
+        if not email or not phone or not password or not confirm_password:
+            from tkinter import messagebox
+            messagebox.showwarning("Missing details", "Please fill in all fields.")
+            return
+
+        import re
+        email_regex = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+        if not re.match(email_regex, email):
+            from tkinter import messagebox
+            messagebox.showwarning("Invalid Email", "Please enter a valid email address.")
+            return
+
+        if not phone.isdigit() or len(phone) != 10:
+            from tkinter import messagebox
+            messagebox.showwarning("Invalid Phone", "Phone number must be exactly 10 digits.")
+            return
+
+        if password != confirm_password:
+            from tkinter import messagebox
+            messagebox.showwarning("Password mismatch", "Passwords do not match.")
+            return
+
+        if len(password) < 4:
+            from tkinter import messagebox
+            messagebox.showwarning("Weak password", "Password must be at least 4 characters.")
+            return
+
+        users = self._load_users()
+        found_user = None
+        for username, data in users.items():
+            if data.get("email") == email and data.get("phone") == phone:
+                found_user = username
+                break
+        
+        if not found_user:
+            from tkinter import messagebox
+            messagebox.showerror("Error", "No account found with these details.")
+            return
+
+        import secrets
+        salt = secrets.token_hex(16)
+        users[found_user]["salt"] = salt
+        users[found_user]["password_hash"] = self._hash_password(password, salt)
+        
+        try:
+            self._save_users(users)
+            from tkinter import messagebox
+            messagebox.showinfo("Success", "Password reset successfully! Please login with your new password.")
+            self._build_login_page()
+        except Exception as e:
+            from tkinter import messagebox
+            messagebox.showerror("Error", f"Failed to reset password: {e}")
+
     def _login_user(self, username, password):
         username_key = self._normalize_username(username)
 
-        if not username_key or not password:
-            messagebox.showwarning("Missing details", "Please enter username and password.")
+        missing_fields = []
+        if not username_key:
+            missing_fields.append("Username or Email")
+        if not password:
+            missing_fields.append("Password")
+
+        if missing_fields:
+            messagebox.showwarning(
+                "Missing details",
+                f"Please enter {self._format_missing_fields(missing_fields)}.",
+            )
             return
 
         users = self._load_users()
         user = users.get(username_key)
+
+        # Support login via email or phone number
+        if not user:
+            for u in users.values():
+                if u.get("email") == username or u.get("phone") == username:
+                    user = u
+                    break
 
         if not user:
             messagebox.showerror("Login failed", "Invalid username or password.")
@@ -1156,7 +1685,7 @@ class RecommendationDesktopApp(tk.Tk):
         title_row = ttk.Frame(header)
         title_row.pack(fill="x")
         ttk.Label(title_row, text="Skin and Hair Care Advisor", style="Title.TLabel").pack(side="left", anchor="w")
-        ttk.Button(title_row, text="Logout", style="Ghost.TButton", command=self._build_login_page).pack(side="right")
+        ttk.Button(title_row, text="Logout", style="Ghost.TButton", command=self._confirm_logout).pack(side="right")
 
         if show_back:
             ttk.Button(title_row, text="Back", style="Ghost.TButton", command=self._build_dashboard_page).pack(side="right", padx=(0, 10))
@@ -1168,10 +1697,75 @@ class RecommendationDesktopApp(tk.Tk):
             return "User"
         return self.current_user.get("full_name") or self.current_user.get("username") or "User"
 
+    def _confirm_logout(self):
+        if messagebox.askyesno("Logout", "Are you sure you want to logout?"):
+            self._build_login_page()
+
+    def _get_user_age_group(self):
+        username = self._current_username()
+        if not username:
+            return None
+        
+        users = self._load_users()
+        user = users.get(username, {})
+        dob = user.get("date_of_birth")
+        if not dob:
+            return None
+            
+        try:
+            birth_year = None
+            if "/" in dob:
+                parts = dob.split("/")
+                if len(parts) == 3:
+                    birth_year = int(parts[2])
+            elif len(dob) == 8 and dob.isdigit():
+                birth_year = int(dob[4:])
+            
+            if birth_year:
+                current_year = datetime.now().year
+                age = current_year - birth_year
+                
+                if age < 18: return "Below 18"
+                if 18 <= age <= 25: return "18-25"
+                if 26 <= age <= 35: return "26-35"
+                if 36 <= age <= 50: return "36-50"
+                return "Above 50"
+        except (ValueError, IndexError):
+            pass
+        return None
+
+    def _get_user_age_value(self):
+        username = self._current_username()
+        if not username:
+            return None
+        
+        users = self._load_users()
+        user = users.get(username, {})
+        dob = user.get("date_of_birth")
+        if not dob:
+            return None
+            
+        try:
+            birth_year = None
+            if "/" in dob:
+                parts = dob.split("/")
+                if len(parts) == 3:
+                    birth_year = int(parts[2])
+            elif len(dob) == 8 and dob.isdigit():
+                birth_year = int(dob[4:])
+            
+            if birth_year:
+                current_year = datetime.now().year
+                return current_year - birth_year
+        except (ValueError, IndexError):
+            pass
+        return None
+
     def _dashboard_stats(self):
         history = self._analysis_history()
         now = datetime.now()
         monthly_count = 0
+        analysis_count = len(history)
         scores = []
         for item in history:
             try:
@@ -1207,12 +1801,12 @@ class RecommendationDesktopApp(tk.Tk):
             "overall": overall,
             "label": label,
             "note": note,
+            "analysis_count": analysis_count,
             "monthly_count": monthly_count,
         }
 
     def _build_dashboard_page(self):
         self._clear_window()
-        self.geometry("1200x800")
 
         canvas = tk.Canvas(self, highlightthickness=0, bg="#050505")
         canvas.pack(fill="both", expand=True)
@@ -1245,132 +1839,192 @@ class RecommendationDesktopApp(tk.Tk):
 
         def _on_click(event):
             boxes = getattr(canvas, "_dashboard_hitboxes", {})
-            if "skin" in boxes and _inside(boxes["skin"], event.x, event.y):
-                self._open_skin_form()
-            elif "hair" in boxes and _inside(boxes["hair"], event.x, event.y):
-                self._open_hair_form()
-            elif "history" in boxes and _inside(boxes["history"], event.x, event.y):
-                self._show_history_reports()
-            elif "profile" in boxes and _inside(boxes["profile"], event.x, event.y):
-                self._show_profile_page()
-            elif "logout" in boxes and _inside(boxes["logout"], event.x, event.y):
-                self._build_login_page()
+            for key, rect in boxes.items():
+                if _inside(rect, event.x, event.y):
+                    if key == "dashboard": self._build_dashboard_page()
+                    elif key == "sidebar_skin": self._open_skin_form()
+                    elif key == "sidebar_hair": self._open_hair_form()
+                    elif key == "history": self._show_history_reports()
+                    elif key == "profile": self._show_profile_page()
+                    elif key == "logout": self._confirm_logout()
+                    elif key == "skin": self._open_skin_form()
+                    elif key == "hair": self._open_hair_form()
 
         canvas.bind("<Button-1>", _on_click)
 
-        def _draw_text(w, h, x, y, **kwargs):
-            px, py = _ref_point(w, h, x, y)
-            font = kwargs.pop("font")
-            size = max(8, int(font[1] * min(w / reference_size[0], h / reference_size[1])))
-            canvas.create_text(px, py, font=(font[0], size, *font[2:]), **kwargs)
-
-        def _draw_mask(w, h, rect, fill="#070808"):
-            x1, y1, x2, y2 = _ref_rect(w, h, rect)
-            canvas.create_rectangle(x1, y1, x2, y2, fill=fill, outline=fill)
-
-        def _draw_profile_icon(w, h, x, y, gender):
-            cx, cy = _ref_point(w, h, x, y)
-            scale = min(w / reference_size[0], h / reference_size[1])
-            r = max(18, int(30 * scale))
-            gender_key = str(gender or "").strip().lower()
-            hair_color = "#1d1510" if gender_key.startswith("f") else "#2b2017"
-            accent = "#f1c34e" if gender_key.startswith("f") else "#d9a63a"
-
-            canvas.create_oval(cx - r, cy - r, cx + r, cy + r, fill="#15110a", outline="#f1c34e", width=max(1, int(2 * scale)))
-            canvas.create_oval(cx - r + 7 * scale, cy - r + 7 * scale, cx + r - 7 * scale, cy + r - 7 * scale, fill="#e5b878", outline="")
-            if gender_key.startswith("m"):
-                canvas.create_arc(cx - r + 8 * scale, cy - r + 4 * scale, cx + r - 8 * scale, cy + 8 * scale, start=0, extent=180, style="pieslice", fill=hair_color, outline="")
-                canvas.create_rectangle(cx - 13 * scale, cy + 9 * scale, cx + 13 * scale, cy + 20 * scale, fill=hair_color, outline="")
-                canvas.create_line(cx - 15 * scale, cy + 7 * scale, cx + 15 * scale, cy + 7 * scale, fill=hair_color, width=max(1, int(2 * scale)))
-            else:
-                canvas.create_arc(cx - r + 4 * scale, cy - r + 2 * scale, cx + r - 4 * scale, cy + r + 14 * scale, start=70, extent=230, style="pieslice", fill=hair_color, outline="")
-                canvas.create_arc(cx - r + 13 * scale, cy - r + 6 * scale, cx + r - 5 * scale, cy + r - 2 * scale, start=280, extent=120, style="pieslice", fill=accent, outline="")
-                canvas.create_oval(cx - 10 * scale, cy - 12 * scale, cx + 12 * scale, cy + 13 * scale, fill="#e5b878", outline="")
-            canvas.create_oval(cx - 7 * scale, cy - 2 * scale, cx - 4 * scale, cy + 1 * scale, fill="#050505", outline="")
-            canvas.create_oval(cx + 5 * scale, cy - 2 * scale, cx + 8 * scale, cy + 1 * scale, fill="#050505", outline="")
-            canvas.create_arc(cx - 8 * scale, cy + 5 * scale, cx + 8 * scale, cy + 15 * scale, start=200, extent=140, style="arc", outline="#050505", width=max(1, int(2 * scale)))
+        def _on_motion(event):
+            boxes = getattr(canvas, "_dashboard_hitboxes", {})
+            for rect in boxes.values():
+                if _inside(rect, event.x, event.y):
+                    canvas.configure(cursor="hand2")
+                    return
+            canvas.configure(cursor="")
+            
+        canvas.bind("<Motion>", _on_motion)
 
         def _on_resize(event):
             canvas.delete("all")
             w, h = event.width, event.height
             stats = self._dashboard_stats()
             display_name = self._get_display_name().split()[0]
-            profile = self._load_users().get(self._current_username(), {})
-            gender = profile.get("gender", "")
+
+            # Draw Sidebar
+            sidebar_hitboxes = self._draw_sidebar(canvas, w, h, active_tab="dashboard")
+            canvas._dashboard_hitboxes = sidebar_hitboxes
+            sidebar_w = sidebar_hitboxes["dashboard"][2]
+            content_scale = min(max(w - sidebar_w, 1) / 1221, max(h, 1) / 1024)
+            content_x = sidebar_w
+            content_y = 0
+
+            def _content_point(x, y):
+                return content_x + (x - 315) * content_scale, content_y + y * content_scale
+
+            def _content_rect(rect):
+                x1, y1 = _content_point(rect[0], rect[1])
+                x2, y2 = _content_point(rect[2], rect[3])
+                return x1, y1, x2, y2
+
+            def _content_font(family, size, *extra):
+                return (family, max(8, int(size * content_scale)), *extra)
+
+            def _content_text(x, y, text, font, fill="#ffffff", anchor="nw", **kwargs):
+                canvas.create_text(
+                    *_content_point(x, y),
+                    text=text,
+                    font=_content_font(*font),
+                    fill=fill,
+                    anchor=anchor,
+                    **kwargs,
+                )
+
+            def _content_mask(rect, fill="#070808"):
+                canvas.create_rectangle(*_content_rect(rect), fill=fill, outline=fill)
+
+            def _draw_live_dashboard_values():
+                history = stats["history"]
+                today_label = datetime.now().strftime("%b %d, %Y")
+
+                # Cover the static sample-user data baked into dashboard_reference.png.
+                for rect, fill in [
+                    ((315, 0, 1536, 110), "#050505"),       # Top header bar (Search, Bell, etc.)
+                    ((345, 118, 900, 195), "#050505"),      # welcome Surya text
+                    ((1215, 18, 1485, 92), "#050505"),      # top-right user icon/text
+                    ((1248, 120, 1448, 185), "#070707"),    # sample date
+                    ((435, 235, 560, 355), "#0c0a0d"),      # sample score ring/value
+                    ((590, 245, 785, 355), "#0c0a0d"),      # score label/value/note
+                    ((1125, 272, 1290, 360), "#090908"),    # analyses count/note
+                ]:
+                    _content_mask(rect, fill)
+
+                _content_text(
+                    350,
+                    35,
+                    f"Welcome back, {display_name}!",
+                    ("Georgia", 34, "bold"),
+                    fill="#f1c34e",
+                )
+                _content_text(
+                    350,
+                    80,
+                    "Here's your skin & hair health overview",
+                    ("Segoe UI", 18),
+                    fill="#f5f0e8",
+                )
+                _content_text(
+                    1318,
+                    35,
+                    f"Hello, {display_name}!",
+                    ("Georgia", 21, "bold"),
+                    fill="#fff2c6",
+                )
+                _content_text(1320, 145, today_label, ("Segoe UI", 18), fill="#f5f0e8")
+
+                sx1, sy1, sx2, sy2 = _content_rect((435, 235, 560, 355))
+                canvas.create_oval(sx1, sy1, sx2, sy2, fill="#100d10", outline="#5d2130", width=max(2, int(5 * content_scale)))
+                _content_text(
+                    498,
+                    295,
+                    f"{stats['overall']}%",
+                    ("Georgia", 29),
+                    fill="#ffffff",
+                    anchor="center",
+                )
+                _content_text(592, 248, "Overall Score", ("Segoe UI", 19), fill="#ffffff")
+                _content_text(592, 288, stats["label"], ("Georgia", 31, "bold"), fill="#ffffff")
+                _content_text(592, 338, stats["note"], ("Segoe UI", 17), fill="#9ee352")
+
+                _content_text(1132, 284, str(stats["analysis_count"]), ("Georgia", 33), fill="#ffffff")
+                _content_text(1132, 340, f"This Month: {stats['monthly_count']}", ("Segoe UI", 16), fill="#9ee352")
+
+                panel = _content_rect((878, 680, 1455, 996))
+                self._draw_round_rect(
+                    canvas,
+                    *panel,
+                    radius=max(10, int(18 * content_scale)),
+                    fill="#070806",
+                    outline="#6f551e",
+                    width=max(1, int(1.2 * content_scale)),
+                )
+                _content_text(902, 704, "Recent Analysis", ("Georgia", 20, "bold"), fill="#f6cf72")
+                _content_text(1348, 708, "View All  ->", ("Segoe UI", 13, "bold"), fill="#f6cf72")
+
+                for index, item in enumerate(history[:4]):
+                    row_y = 742 + index * 58
+                    is_skin = item.get("type") == "skin"
+                    analysis_type = "Skin Analysis" if is_skin else "Hair Analysis"
+                    label = str(item.get("label") or "Completed")
+                    date = str(item.get("date") or "")
+                    if len(label) > 26:
+                        label = label[:23] + "..."
+
+                    ix1, iy1, ix2, iy2 = _content_rect((904, row_y - 4, 950, row_y + 42))
+                    canvas.create_oval(ix1, iy1, ix2, iy2, fill="#13110d", outline="#9f7a26", width=max(1, int(1.2 * content_scale)))
+                    icon_size = (max(15, int(28 * content_scale)), max(15, int(28 * content_scale)))
+                    icon = self._load_icon("shield" if is_skin else "leaf", icon_size)
+                    if icon:
+                        canvas.create_image((ix1 + ix2) / 2, (iy1 + iy2) / 2, image=icon)
+                    else:
+                        _content_text(927, row_y + 18, "S" if is_skin else "H", ("Segoe UI", 13, "bold"), fill="#f1c34e", anchor="center")
+
+                    _content_text(974, row_y, analysis_type, ("Segoe UI", 15, "bold"), fill="#ffffff")
+                    _content_text(974, row_y + 24, date, ("Segoe UI", 13), fill="#d8d0c6")
+                    tag_x1, tag_y1, tag_x2, tag_y2 = _content_rect((1238, row_y + 5, 1388, row_y + 35))
+                    self._draw_round_rect(
+                        canvas,
+                        tag_x1,
+                        tag_y1,
+                        tag_x2,
+                        tag_y2,
+                        radius=max(6, int(8 * content_scale)),
+                        fill="#11170b" if is_skin else "#111724",
+                        outline="#4f6823" if is_skin else "#31577b",
+                        width=max(1, int(content_scale)),
+                    )
+                    _content_text(1313, row_y + 20, label, ("Segoe UI", 12), fill="#fff2c6", anchor="center")
+                    _content_text(1420, row_y + 17, ">", ("Segoe UI", 20, "bold"), fill="#f6cf72", anchor="center")
+
+                    if index < min(len(history), 4) - 1:
+                        lx1, ly1 = _content_point(974, row_y + 50)
+                        lx2, ly2 = _content_point(1428, row_y + 50)
+                        canvas.create_line(lx1, ly1, lx2, ly2, fill="#2d2412", width=max(1, int(content_scale)))
 
             if Image is not None and ImageTk is not None and reference_path.exists():
                 try:
-                    bg_image = Image.open(reference_path).convert("RGB")
-                    resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
-                    bg_image.thumbnail((max(w, 1), max(h, 1)), resample)
-                    bg_canvas = Image.new("RGB", (max(w, 1), max(h, 1)), "#050505")
-                    offset = ((max(w, 1) - bg_image.width) // 2, (max(h, 1) - bg_image.height) // 2)
-                    bg_canvas.paste(bg_image, offset)
-                    bg_photo = ImageTk.PhotoImage(bg_canvas)
-                    canvas.bg_photo = bg_photo
-                    canvas.create_image(0, 0, image=bg_photo, anchor="nw")
+                    source = Image.open(reference_path).convert("RGB")
+                    content_img = source.crop((315, 0, 1536, 1024))
+                    content_img.thumbnail((max(w - sidebar_w, 1), max(h, 1)), Image.Resampling.LANCZOS)
+                    photo = ImageTk.PhotoImage(content_img)
+                    canvas.content_photo = photo
+                    canvas.create_image(sidebar_w, 0, image=photo, anchor="nw")
                 except Exception:
-                    canvas.configure(bg="#050505")
+                    canvas.create_rectangle(sidebar_w, 0, w, h, fill="#050505", outline="")
 
-            # Replace sample user/date/stat text with live user data.
-            _draw_mask(w, h, (340, 118, 765, 205), "#070808")
-            _draw_mask(w, h, (1195, 18, 1495, 92), "#070808")
-            _draw_mask(w, h, (1276, 126, 1460, 185), "#11100d")
-            _draw_mask(w, h, (450, 270, 525, 315), "#0b0a0d")
-            _draw_mask(w, h, (575, 245, 760, 360), "#0b0a0d")
-            _draw_mask(w, h, (1100, 245, 1260, 360), "#080909")
-            _draw_mask(w, h, (880, 690, 1435, 970), "#080909")
+            _draw_live_dashboard_values()
 
-            greeting_size = 30 if len(display_name) > 10 else 34
-            _draw_text(
-                w,
-                h,
-                342,
-                130,
-                text=f"Welcome back, {display_name}!",
-                font=("Georgia", greeting_size, "bold"),
-                fill="#f1c34e",
-                anchor="nw",
-            )
-            _draw_text(w, h, 342, 178, text="Here's your skin & hair health overview", font=("Segoe UI", 18), fill="#ffffff", anchor="nw")
-
-            _draw_profile_icon(w, h, 1268, 56, gender)
-            _draw_text(w, h, 1325, 40, text=f"Hello, {display_name}!", font=("Georgia", 21, "bold"), fill="#fff2c6", anchor="nw")
-            _draw_text(w, h, 1325, 68, text="Premium User", font=("Segoe UI", 14), fill="#f1c34e", anchor="nw")
-            _draw_text(w, h, 1292, 150, text=datetime.now().strftime("%b %d, %Y"), font=("Georgia", 18), fill="#fff2c6", anchor="nw")
-
-            _draw_text(w, h, 458, 282, text=f"{stats['overall']}%", font=("Georgia", 28), fill="#ffffff", anchor="center")
-            _draw_text(w, h, 580, 248, text="Overall Score", font=("Segoe UI", 18), fill="#ffffff", anchor="nw")
-            _draw_text(w, h, 580, 286, text=stats["label"], font=("Georgia", 30, "bold"), fill="#ffffff", anchor="nw")
-            _draw_text(w, h, 580, 334, text=stats["note"], font=("Segoe UI", 17), fill="#92e044", anchor="nw")
-
-            _draw_text(w, h, 1110, 248, text="Analyses Done", font=("Segoe UI", 18), fill="#ffffff", anchor="nw")
-            _draw_text(w, h, 1110, 286, text=str(stats["monthly_count"]), font=("Georgia", 34), fill="#ffffff", anchor="nw")
-            _draw_text(w, h, 1110, 334, text="This Month", font=("Segoe UI", 17), fill="#92e044", anchor="nw")
-
-            _draw_text(w, h, 884, 705, text="Recent Analysis", font=("Georgia", 18, "bold"), fill="#f1c34e", anchor="nw")
-            _draw_text(w, h, 1320, 707, text="View All ->", font=("Segoe UI", 14), fill="#f1c34e", anchor="nw")
-            recent = stats["history"][:4]
-            if not recent:
-                _draw_text(w, h, 920, 780, text="No analysis yet. Start with skin or hair analysis.", font=("Segoe UI", 16), fill="#ffffff", anchor="nw")
-            else:
-                y = 755
-                for item in recent:
-                    title = "Skin Analysis" if item.get("type") == "skin" else "Hair Analysis"
-                    label = str(item.get("label") or "Completed")[:28]
-                    color = "#b4dd64" if item.get("type") == "skin" else "#9ed3ff"
-                    _draw_text(w, h, 960, y, text=title, font=("Segoe UI", 15), fill="#ffffff", anchor="nw")
-                    _draw_text(w, h, 960, y + 24, text=item.get("date", ""), font=("Segoe UI", 12), fill="#d7d0c6", anchor="nw")
-                    _draw_text(w, h, 1220, y + 11, text=label, font=("Segoe UI", 12), fill=color, anchor="nw")
-                    y += 60
-
-            canvas._dashboard_hitboxes = {
-                "skin": _ref_rect(w, h, (560, 590, 760, 635)),
-                "hair": _ref_rect(w, h, (1110, 590, 1325, 635)),
-                "history": _ref_rect(w, h, (0, 450, 315, 520)),
-                "profile": _ref_rect(w, h, (0, 520, 315, 590)),
-                "logout": _ref_rect(w, h, (0, 940, 190, 1020)),
-            }
+            canvas._dashboard_hitboxes.update({
+                "skin": _content_rect((350, 400, 865, 662)),
+                "hair": _content_rect((885, 400, 1455, 662)),
+            })
 
         canvas.bind("<Configure>", _on_resize)
 
@@ -1412,46 +2066,10 @@ class RecommendationDesktopApp(tk.Tk):
         users = self._load_users()
         user = users.get(username, {})
 
-        page = tk.Frame(self, bg="#050505")
-        page.pack(fill="both", expand=True)
+        canvas = tk.Canvas(self, bg="#050505", highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
 
-        header = tk.Frame(page, bg="#050505", padx=34, pady=24)
-        header.pack(fill="x")
-        tk.Label(header, text="glow vth flow", bg="#050505", fg="#f1c34e", font=("Georgia", 20, "bold")).pack(side="left")
-        tk.Button(
-            header,
-            text="Back to Dashboard",
-            command=self._build_dashboard_page,
-            bg="#11100d",
-            fg="#f1c34e",
-            activebackground="#1a1710",
-            activeforeground="#ffffff",
-            relief="solid",
-            bd=1,
-            padx=14,
-            pady=7,
-            cursor="hand2",
-            font=("Segoe UI", 10, "bold"),
-        ).pack(side="right")
-
-        shell = tk.Frame(page, bg="#050505", padx=42, pady=12)
-        shell.pack(fill="both", expand=True)
-
-        card = tk.Frame(shell, bg="#0c0c0c", highlightbackground="#9f7a26", highlightthickness=1, padx=34, pady=30)
-        card.pack(fill="both", expand=True)
-
-        tk.Label(card, text="Profile", bg="#0c0c0c", fg="#ffffff", font=("Georgia", 34, "bold")).pack(anchor="w")
-        tk.Label(
-            card,
-            text="Manage your personal details for your skin and hair care journey.",
-            bg="#0c0c0c",
-            fg="#d8d0c6",
-            font=("Segoe UI", 13),
-        ).pack(anchor="w", pady=(4, 24))
-
-        form = tk.Frame(card, bg="#0c0c0c")
-        form.pack(fill="x")
-
+        # Profile fields setup
         profile_vars = {
             "full_name": tk.StringVar(value=user.get("full_name", "")),
             "date_of_birth": tk.StringVar(value=user.get("date_of_birth", "")),
@@ -1468,66 +2086,90 @@ class RecommendationDesktopApp(tk.Tk):
             ("Email", "email", "Enter email address"),
         ]
 
-        entries = []
-        for index, (label, key, placeholder) in enumerate(fields):
-            has_saved_value = bool(profile_vars[key].get())
-            row = index // 2
-            col = index % 2
-            box = tk.Frame(form, bg="#0c0c0c")
-            box.grid(row=row, column=col, sticky="ew", padx=(0, 24) if col == 0 else (0, 0), pady=(0, 18))
-            tk.Label(box, text=label, bg="#0c0c0c", fg="#f1c34e", font=("Segoe UI", 11, "bold")).pack(anchor="w", pady=(0, 6))
-            entry = tk.Entry(
-                box,
-                textvariable=profile_vars[key],
-                bg="#111111",
-                fg="#f5f0e8",
-                insertbackground="#f4bd4f",
-                disabledbackground="#111111",
-                disabledforeground="#d8d0c6",
-                relief="solid",
-                bd=1,
-                font=("Georgia", 14),
-            )
-            entry.pack(fill="x", ipady=11)
-            if not has_saved_value:
-                profile_vars[key].set(placeholder)
-                entry.configure(fg="#8e867c")
+        def _on_resize(event):
+            canvas.delete("all")
+            w, h = event.width, event.height
+            sidebar_hitboxes = self._draw_sidebar(canvas, w, h, active_tab="profile")
+            canvas._profile_hitboxes = sidebar_hitboxes
+            sidebar_w = sidebar_hitboxes["dashboard"][2]
 
-                def focus_in(e, ent=entry, var=profile_vars[key], ph=placeholder):
-                    if var.get() == ph:
-                        var.set("")
-                        ent.configure(fg="#f5f0e8")
+            content_x = sidebar_w + 60
+            canvas.create_text(content_x, 60, text="Account Profile", font=("Georgia", 36, "bold"), fill="#ffffff", anchor="nw")
+            canvas.create_text(content_x, 115, text="Manage your personal details and journey settings.", font=("Segoe UI", 15), fill="#d8d0c6", anchor="nw")
 
-                def focus_out(e, ent=entry, var=profile_vars[key], ph=placeholder):
-                    if not var.get():
-                        var.set(ph)
-                        ent.configure(fg="#8e867c")
+            form_y = 180
+            for i, (label, key, placeholder) in enumerate(fields):
+                row_y = form_y + i * 95
+                canvas.create_text(content_x, row_y, text=label, font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+                
+                entry = tk.Entry(self, bg="#111111", fg="#f5f0e8", insertbackground="#f4bd4f", relief="solid", bd=1, font=("Georgia", 15))
+                entry.insert(0, profile_vars[key].get() or placeholder)
+                if not profile_vars[key].get():
+                    entry.configure(fg="#8e867c")
+                
+                if key == "date_of_birth":
+                    entry.configure(state="normal" if editing else "disabled")
+                    canvas.create_window(content_x, row_y + 30, window=entry, width=240, height=45, anchor="nw")
+                    
+                    # Age field UI beside DOB
+                    age_val = self._get_user_age_value()
+                    age_str = f"{age_val} years" if age_val is not None else "---"
+                    
+                    canvas.create_text(content_x + 260, row_y, text="Age", font=("Segoe UI", 12, "bold"), fill="#f1c34e", anchor="nw")
+                    age_entry = tk.Entry(self, bg="#111111", fg="#f5f0e8", relief="solid", bd=1, font=("Georgia", 15), justify="center")
+                    age_entry.insert(0, age_str)
+                    age_entry.configure(state="disabled")
+                    canvas.create_window(content_x + 260, row_y + 30, window=age_entry, width=240, height=45, anchor="nw")
+                else:
+                    entry.configure(state="normal" if editing else "disabled")
+                    canvas.create_window(content_x, row_y + 30, window=entry, width=500, height=45, anchor="nw")
 
-                entry.bind("<FocusIn>", focus_in)
-                entry.bind("<FocusOut>", focus_out)
-            entries.append((entry, key, placeholder))
+            # Actions
+            btn_y = form_y + len(fields) * 95 + 20
+            if editing:
+                def save():
+                    self._save_profile(profile_vars)
+                btn_save = tk.Button(self, text="Save Changes", command=save, bg="#d9a63a", fg="#111111", font=("Georgia", 13, "bold"), padx=30, pady=10, relief="flat", cursor="hand2")
+                canvas.create_window(content_x, btn_y, window=btn_save, anchor="nw")
+                
+                btn_cancel = tk.Button(self, text="Cancel", command=lambda: self._show_profile_page(editing=False), bg="#11100d", fg="#f1c34e", font=("Segoe UI", 11, "bold"), padx=25, pady=8, relief="solid", bd=1, cursor="hand2")
+                canvas.create_window(content_x + 200, btn_y + 2, window=btn_cancel, anchor="nw")
+            else:
+                btn_edit = tk.Button(self, text="Edit Profile", command=lambda: self._show_profile_page(editing=True), bg="#d9a63a", fg="#111111", font=("Georgia", 13, "bold"), padx=30, pady=10, relief="flat", cursor="hand2")
+                canvas.create_window(content_x, btn_y, window=btn_edit, anchor="nw")
 
-        form.grid_columnconfigure(0, weight=1)
-        form.grid_columnconfigure(1, weight=1)
+                btn_delete = tk.Button(
+                    self,
+                    text="Delete Account",
+                    command=self._delete_current_account,
+                    bg="#7f1d1d",
+                    fg="#ffffff",
+                    activebackground="#b91c1c",
+                    activeforeground="#ffffff",
+                    font=("Segoe UI", 11, "bold"),
+                    padx=25,
+                    pady=9,
+                    relief="flat",
+                    cursor="hand2",
+                )
+                canvas.create_window(content_x + 180, btn_y + 1, window=btn_delete, anchor="nw")
 
-        for entry, _, _ in entries:
-            entry.configure(state="normal" if editing else "disabled")
+        def _on_click(event):
+            boxes = getattr(canvas, "_profile_hitboxes", {})
+            for key, rect in boxes.items():
+                if rect[0] <= event.x <= rect[2] and rect[1] <= event.y <= rect[3]:
+                    if key == "dashboard": self._build_dashboard_page()
+                    elif key == "sidebar_skin": self._open_skin_form()
+                    elif key == "sidebar_hair": self._open_hair_form()
+                    elif key == "history": self._show_history_reports()
+                    elif key == "profile": self._show_profile_page()
+                    elif key == "settings": self._show_settings_page()
+                    elif key == "logout": self._confirm_logout()
+                    return
 
-        actions = tk.Frame(card, bg="#0c0c0c")
-        actions.pack(fill="x", pady=(18, 0))
+        canvas.bind("<Configure>", _on_resize)
+        canvas.bind("<Button-1>", _on_click)
 
-        if editing:
-            def clean_and_save():
-                for _, key, placeholder in entries:
-                    if profile_vars[key].get() == placeholder:
-                        profile_vars[key].set("")
-                self._save_profile(profile_vars)
-
-            tk.Button(actions, text="Save Profile", command=clean_and_save, bg="#d9a63a", fg="#111111", activebackground="#f1c34e", relief="flat", padx=26, pady=11, cursor="hand2", font=("Georgia", 14, "bold")).pack(side="left")
-            tk.Button(actions, text="Cancel", command=lambda: self._show_profile_page(editing=False), bg="#11100d", fg="#f1c34e", activebackground="#1a1710", activeforeground="#ffffff", relief="solid", bd=1, padx=22, pady=10, cursor="hand2", font=("Segoe UI", 11, "bold")).pack(side="left", padx=(14, 0))
-        else:
-            tk.Button(actions, text="Edit Profile", command=lambda: self._show_profile_page(editing=True), bg="#d9a63a", fg="#111111", activebackground="#f1c34e", relief="flat", padx=26, pady=11, cursor="hand2", font=("Georgia", 14, "bold")).pack(side="left")
-            tk.Button(actions, text="Delete Account", command=self._delete_current_account, bg="#1a0909", fg="#ffb4a8", activebackground="#8b1e1e", activeforeground="#ffffff", relief="solid", bd=1, padx=24, pady=10, cursor="hand2", font=("Segoe UI", 11, "bold")).pack(side="right")
 
     def _delete_current_account(self):
         username = self._current_username()
@@ -1563,57 +2205,61 @@ class RecommendationDesktopApp(tk.Tk):
         canvas = tk.Canvas(self, highlightthickness=0, bg="#050505")
         canvas.pack(fill="both", expand=True)
         history = self._analysis_history()
-        canvas._history_delete_hitboxes = {}
-
-        def _inside(rect, x, y):
-            x1, y1, x2, y2 = rect
-            return x1 <= x <= x2 and y1 <= y <= y2
-
-        def _on_click(event):
-            boxes = getattr(canvas, "_history_delete_hitboxes", {})
-            for history_index, rect in boxes.items():
-                if _inside(rect, event.x, event.y):
-                    self._delete_history_report(history_index)
-                    return
-
-        canvas.bind("<Button-1>", _on_click)
 
         def _on_resize(event):
             canvas.delete("all")
             canvas._history_delete_hitboxes = {}
             w, h = event.width, event.height
-            canvas.create_rectangle(0, 0, w, h, fill="#050505", outline="")
-            canvas.create_text(44, 36, text="glow vth flow", font=("Georgia", 22, "bold"), fill="#f1c34e", anchor="nw")
-            canvas.create_text(44, 82, text=f"{self._get_display_name()}'s History Reports", font=("Georgia", 34, "bold"), fill="#ffffff", anchor="nw")
-            canvas.create_text(44, 128, text="Every completed skin and hair analysis is saved here for this account.", font=("Segoe UI", 15), fill="#d8d0c6", anchor="nw")
+            sidebar_hitboxes = self._draw_sidebar(canvas, w, h, active_tab="history")
+            canvas._history_hitboxes = sidebar_hitboxes
+            sidebar_w = sidebar_hitboxes["dashboard"][2]
 
-            x1, y1, x2 = 44, 190, w - 44
-            canvas.create_rectangle(x1, y1, x2, h - 90, fill="#0c0c0c", outline="#9f7a26", width=1)
+            content_x = sidebar_w + 60
+            canvas.create_text(content_x, 60, text="History Reports", font=("Georgia", 36, "bold"), fill="#ffffff", anchor="nw")
+            
+            x1, y1 = content_x, 150
+            x2 = w - 60
+            canvas.create_rectangle(x1, y1, x2, h - 60, fill="#0c0c0c", outline="#9f7a26", width=1)
 
             if not history:
-                canvas.create_text(x1 + 28, y1 + 36, text="No reports yet. Complete a skin or hair analysis to build your history.", font=("Segoe UI", 16), fill="#ffffff", anchor="nw")
+                canvas.create_text(x1 + 30, y1 + 30, text="No reports yet.", font=("Segoe UI", 16), fill="#ffffff", anchor="nw")
                 return
 
-            y = y1 + 28
-            for index, item in enumerate(history[:12], start=1):
+            y = y1 + 30
+            for index, item in enumerate(history[:10], start=1):
                 title = "Skin Analysis" if item.get("type") == "skin" else "Hair Analysis"
-                label = item.get("label", "Completed")
-                date = item.get("date", "")
-                canvas.create_text(x1 + 28, y, text=f"{index:02d}", font=("Georgia", 18, "bold"), fill="#f1c34e", anchor="nw")
-                canvas.create_text(x1 + 82, y, text=title, font=("Segoe UI", 17, "bold"), fill="#ffffff", anchor="nw")
-                canvas.create_text(x1 + 82, y + 26, text=date, font=("Segoe UI", 12), fill="#cfc6ba", anchor="nw")
-                canvas.create_text(x1 + 330, y, text=label, font=("Segoe UI", 15), fill="#f1c34e", anchor="nw")
-                delete_box = (x2 - 58, y - 2, x2 - 24, y + 34)
-                canvas._history_delete_hitboxes[index - 1] = delete_box
-                bx1, by1, bx2, by2 = delete_box
-                canvas.create_rectangle(bx1, by1, bx2, by2, fill="#11100d", outline="#9f7a26", width=1)
-                canvas.create_line(bx1 + 10, by1 + 10, bx2 - 10, by2 - 10, fill="#f1c34e", width=2)
-                canvas.create_line(bx2 - 10, by1 + 10, bx1 + 10, by2 - 10, fill="#f1c34e", width=2)
-                canvas.create_line(x1 + 24, y + 56, x2 - 24, y + 56, fill="#2d2617")
-                y += 66
+                canvas.create_text(x1 + 30, y, text=f"{index:02d}  {title}", font=("Segoe UI", 16, "bold"), fill="#ffffff", anchor="nw")
+                canvas.create_text(x1 + 330, y, text=item.get("label", ""), font=("Segoe UI", 14), fill="#f1c34e", anchor="nw")
+                
+                delete_box = (x2 - 100, y, x2 - 40, y + 35)
+                canvas._history_delete_hitboxes[index-1] = delete_box
+                canvas.create_rectangle(*delete_box, fill="#1a0909", outline="#f1c34e")
+                canvas.create_text((delete_box[0]+delete_box[2])/2, (delete_box[1]+delete_box[3])/2, text="Del", fill="#ffffff")
+                y += 55
+
+        def _on_click(event):
+            # Check sidebar
+            boxes = getattr(canvas, "_history_hitboxes", {})
+            for key, rect in boxes.items():
+                if rect[0] <= event.x <= rect[2] and rect[1] <= event.y <= rect[3]:
+                    if key == "dashboard": self._build_dashboard_page()
+                    elif key == "sidebar_skin": self._open_skin_form()
+                    elif key == "sidebar_hair": self._open_hair_form()
+                    elif key == "history": self._show_history_reports()
+                    elif key == "profile": self._show_profile_page()
+                    elif key == "settings": self._show_settings_page()
+                    elif key == "logout": self._confirm_logout()
+                    return
+            
+            # Check delete
+            d_boxes = getattr(canvas, "_history_delete_hitboxes", {})
+            for idx, rect in d_boxes.items():
+                if rect[0] <= event.x <= rect[2] and rect[1] <= event.y <= rect[3]:
+                    self._delete_history_report(idx)
+                    return
 
         canvas.bind("<Configure>", _on_resize)
-        ttk.Button(self, text="Back to Dashboard", style="Ghost.TButton", command=self._build_dashboard_page).place(relx=0.97, rely=0.04, anchor="ne")
+        canvas.bind("<Button-1>", _on_click)
 
     def _delete_history_report(self, history_index):
         username = self._current_username()
@@ -1738,10 +2384,6 @@ class RecommendationDesktopApp(tk.Tk):
         ttk.Button(body, text=f"Open {title}", style="Primary.TButton", command=command).pack(anchor="w")
         return card
 
-
-
-
-
     @staticmethod
     def _build_result_box(parent, title):
         ttk.Label(parent, text=title, style="Panel.TLabel", font=("Segoe UI", 12, "bold")).pack(anchor="w", pady=(0, 10))
@@ -1751,144 +2393,47 @@ class RecommendationDesktopApp(tk.Tk):
 
     def _show_results_page(self, title, msg):
         self._clear_window()
+        canvas = tk.Canvas(self, bg="#050505", highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
 
-        page = tk.Canvas(self, bg="#050505", highlightthickness=0)
-        page.pack(fill="both", expand=True)
-        result_bg_path = UI_ASSET_DIR / "home_start_page.png"
+        def _on_resize(event):
+            canvas.delete("all")
+            w, h = event.width, event.height
+            sidebar_hitboxes = self._draw_sidebar(canvas, w, h)
+            canvas._result_hitboxes = sidebar_hitboxes
+            sidebar_w = sidebar_hitboxes["dashboard"][2]
 
-        def _paint_result_background(event=None):
-            w = max(1, page.winfo_width())
-            h = max(1, page.winfo_height())
-            page.delete("result_bg")
-            if Image is not None and ImageTk is not None and result_bg_path.exists():
-                try:
-                    from PIL import ImageFilter, ImageOps
+            content_x = sidebar_w + 60
+            canvas.create_text(content_x, 60, text=title, font=("Georgia", 36, "bold"), fill="#f6cf72", anchor="nw")
+            
+            box_y = 150
+            canvas.create_rectangle(content_x, box_y, w - 60, h - 60, fill="#0c0a07", outline="#9f7a26")
+            
+            # Text inside box
+            res_text = tk.Text(self, bg="#0c0a07", fg="#f7ead0", font=("Georgia", 14), wrap="word", relief="flat", padx=30, pady=30)
+            res_text.insert("1.0", msg)
+            res_text.configure(state="disabled")
+            canvas.create_window(content_x + 5, box_y + 5, window=res_text, width=w-sidebar_w-130, height=h-box_y-70, anchor="nw")
 
-                    source = Image.open(result_bg_path).convert("RGB")
-                    resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
-                    bg_image = ImageOps.fit(source, (w, h), method=resample, centering=(0.5, 0.5))
-                    bg_image = bg_image.filter(ImageFilter.GaussianBlur(5))
-                    dark_layer = Image.new("RGB", (w, h), "#030302")
-                    bg_image = Image.blend(bg_image, dark_layer, 0.5)
-                    self._result_bg_photo = ImageTk.PhotoImage(bg_image)
-                    page.create_image(0, 0, image=self._result_bg_photo, anchor="nw", tags="result_bg")
-                except Exception:
-                    page.create_rectangle(0, 0, w, h, fill="#050505", outline="", tags="result_bg")
-            else:
-                page.create_rectangle(0, 0, w, h, fill="#050505", outline="", tags="result_bg")
+        def _on_click(event):
+            boxes = getattr(canvas, "_result_hitboxes", {})
+            for key, rect in boxes.items():
+                if rect[0] <= event.x <= rect[2] and rect[1] <= event.y <= rect[3]:
+                    if key == "dashboard": self._build_dashboard_page()
+                    elif key == "sidebar_skin": self._open_skin_form()
+                    elif key == "sidebar_hair": self._open_hair_form()
+                    elif key == "history": self._show_history_reports()
+                    elif key == "profile": self._show_profile_page()
+                    elif key == "settings": self._show_settings_page()
+                    elif key == "logout": self._confirm_logout()
+                    return
 
-            page.create_rectangle(0, 0, w, h, fill="#000000", stipple="gray25", outline="", tags="result_bg")
-            page.create_line(34, 104, w - 34, 104, fill="#9f7a26", width=1, tags="result_bg")
-            page.create_line(34, h - 34, w - 34, h - 34, fill="#9f7a26", width=1, tags="result_bg")
-            page.tag_lower("result_bg")
-
-        page.bind("<Configure>", _paint_result_background)
-
-        header = tk.Frame(page, bg="#080705", height=82)
-        header.place(relx=0, rely=0, relwidth=1, height=82)
-        header.pack_propagate(False)
-
-        tk.Label(
-            header,
-            text="Glow vth Flow",
-            bg="#080705",
-            fg="#f6cf72",
-            font=("Georgia", 22, "bold"),
-        ).pack(side="left", padx=(34, 10), pady=22)
-        tk.Label(
-            header,
-            text="Recommendation System",
-            bg="#080705",
-            fg="#d9c698",
-            font=("Segoe UI", 11),
-        ).pack(side="left", pady=28)
-
-        tk.Button(
-            header,
-            text="Back to Dashboard",
-            command=self._build_dashboard_page,
-            bg="#12100b",
-            fg="#f6cf72",
-            activebackground="#d9a63a",
-            activeforeground="#050505",
-            relief="solid",
-            bd=1,
-            highlightthickness=1,
-            highlightbackground="#9f7a26",
-            cursor="hand2",
-            padx=18,
-            pady=8,
-            font=("Segoe UI", 10, "bold"),
-        ).pack(side="right", padx=34, pady=18)
-
-        body = tk.Frame(page, bg="#050505", highlightbackground="#9f7a26", highlightthickness=1)
-        body.place(relx=0.5, rely=0.55, anchor="center", relwidth=0.88, relheight=0.78)
-
-        content = tk.Frame(body, bg="#050505")
-        content.pack(fill="both", expand=True, padx=28, pady=26)
-
-        title_card = tk.Frame(content, bg="#0c0a07", highlightbackground="#9f7a26", highlightthickness=1)
-        title_card.pack(fill="x")
-        title_card.grid_columnconfigure(0, weight=1)
-
-        tk.Label(
-            title_card,
-            text=title,
-            bg="#0c0a07",
-            fg="#f6cf72",
-            font=("Georgia", 32, "bold"),
-        ).grid(row=0, column=0, sticky="w", padx=28, pady=(24, 4))
-        tk.Label(
-            title_card,
-            text="Natural care insights with personalized Ayurveda-inspired remedies",
-            bg="#0c0a07",
-            fg="#d9c698",
-            font=("Segoe UI", 13),
-        ).grid(row=1, column=0, sticky="w", padx=30, pady=(0, 24))
-
-        result_shell = tk.Frame(content, bg="#050505", highlightbackground="#2d2412", highlightthickness=1)
-        result_shell.pack(fill="both", expand=True, pady=(24, 0))
-
-        result_header = tk.Frame(result_shell, bg="#100e0a")
-        result_header.pack(fill="x")
-        tk.Label(
-            result_header,
-            text="Personalized Recommendations",
-            bg="#100e0a",
-            fg="#f6cf72",
-            font=("Segoe UI", 14, "bold"),
-        ).pack(side="left", padx=22, pady=14)
-        text_wrap = tk.Frame(result_shell, bg="#090806")
-        text_wrap.pack(fill="both", expand=True, padx=18, pady=18)
-        text_wrap.grid_rowconfigure(0, weight=1)
-        text_wrap.grid_columnconfigure(0, weight=1)
-
-        result_text = tk.Text(
-            text_wrap,
-            bg="#090806",
-            fg="#f7ead0",
-            insertbackground="#f6cf72",
-            selectbackground="#73561b",
-            selectforeground="#ffffff",
-            font=("Georgia", 14),
-            wrap="word",
-            relief="flat",
-            padx=22,
-            pady=20,
-            spacing1=4,
-            spacing2=3,
-            spacing3=12,
-        )
-        scrollbar = ttk.Scrollbar(text_wrap, orient="vertical", command=result_text.yview)
-        result_text.configure(yscrollcommand=scrollbar.set)
-        result_text.grid(row=0, column=0, sticky="nsew")
-        scrollbar.grid(row=0, column=1, sticky="ns")
-        result_text.insert("1.0", msg)
-        result_text.configure(state="disabled")
-
+        canvas.bind("<Configure>", _on_resize)
+        canvas.bind("<Button-1>", _on_click)
 
     def _open_hair_form(self):
         questions = [
+            {"field": "recommend_for", "label": "Recommend for", "options": ["Self", "Others"]},
             {"field": "main_concern", "label": "What is your main hair concern?", "options": HAIR_OPTIONS["main_concern"]},
             {"field": "age_group", "label": "What is your age group?", "options": HAIR_OPTIONS["age_group"]},
             {"field": "natural_hair_type", "label": "What is your natural hair type?", "options": HAIR_OPTIONS["natural_hair_type"]},
@@ -1900,6 +2445,7 @@ class RecommendationDesktopApp(tk.Tk):
 
     def _open_skin_form(self):
         questions = [
+            {"field": "recommend_for", "label": "Recommend for", "options": ["Self", "Others"]},
             {"field": "age_group", "label": "What is your age group?", "options": SKIN_OPTIONS["age_group"]},
             {"field": "skin_type", "label": "What is your skin type?", "options": SKIN_OPTIONS["skin_type"]},
             {"field": "main_concerns", "label": "Select your main skin concern(s).", "options": SKIN_CONCERNS, "multi": True},
@@ -1908,26 +2454,33 @@ class RecommendationDesktopApp(tk.Tk):
             {"field": "water_intake", "label": "How is your daily water intake?", "options": SKIN_OPTIONS["water_intake"]},
             {"field": "food_habit", "label": "How is your food habit or diet?", "options": SKIN_OPTIONS["food_habit"]},
             {"field": "image", "label": "Would you like to upload a skin image?", "options": ["Upload Skin Image", "Skip"]},
-            {"field": "allergic_ingredients", "label": "Any ingredients you are allergic to?", "text": True, "placeholder": "Example: Lemon, Honey or None"},
+            {"field": "has_allergies", "label": "Any ingredients you are allergic to?", "options": ["Yes", "No"]},
+            {"field": "allergic_ingredients", "label": "Please specify the ingredients you are allergic to:", "text": True, "placeholder": "Example: Lemon, Honey"},
         ]
         self._build_analysis_chat("skin", questions)
 
     def _build_analysis_chat(self, kind, questions):
         self._clear_window()
-        self.geometry("1200x800")
 
         canvas = tk.Canvas(self, highlightthickness=0, bg="#050505")
         canvas.pack(fill="both", expand=True)
+        
         reference_path = UI_ASSET_DIR / "analysis_chat_reference.png"
         reference_size = (1536, 1024)
+        
+        # Pre-fill age group if available and it's for Self
         answers = {}
+        age_group = self._get_user_age_group()
+        # We'll check if it's 'Self' later when recommend_for is answered, 
+        # but for now we can pre-set it. If they choose 'Others', we'll clear it.
+        
         selections = set()
         state = {"index": 0, "hitboxes": {}, "entry": None}
 
         def _scale(w, h):
             src_w, src_h = reference_size
             scale = min(w / src_w, h / src_h)
-            return scale, (w - src_w * scale) / 2, (h - src_h * scale) / 2
+            return scale, 0, 0
 
         def _pt(w, h, x, y):
             scale, ox, oy = _scale(w, h)
@@ -1973,12 +2526,63 @@ class RecommendationDesktopApp(tk.Tk):
 
         def _next_question():
             _clean_entry()
+            
+            # Special case: if we just answered 'recommend_for'
+            q_current = questions[state["index"]]
+            if q_current["field"] == "recommend_for":
+                if answers.get("recommend_for") == "Self":
+                    age_group = self._get_user_age_group()
+                    if age_group:
+                        answers["age_group"] = age_group
+                else:
+                    # If for others, make sure age_group is NOT pre-filled
+                    if "age_group" in answers:
+                        del answers["age_group"]
+            
+            if q_current["field"] == "has_allergies":
+                if answers.get("has_allergies") == "No":
+                    answers["allergic_ingredients"] = "None"
+                else:
+                    # If they select Yes, ensure they are asked (clear auto-filled "None")
+                    if answers.get("allergic_ingredients") == "None":
+                        del answers["allergic_ingredients"]
+
             state["index"] += 1
             selections.clear()
+            
+            # Skip questions that already have an answer
+            while state["index"] < len(questions) and questions[state["index"]]["field"] in answers:
+                state["index"] += 1
+
             if state["index"] >= len(questions):
                 self._submit_analysis_answers(kind, answers)
                 return
             _render()
+
+        def _prev_question():
+            if state["index"] > 0:
+                _clean_entry()
+                state["index"] -= 1
+                
+                # Skip backward over questions that were auto-filled or conditionally skipped
+                while state["index"] > 0:
+                    q = questions[state["index"]]
+                    is_auto_age = (q["field"] == "age_group" and self._get_user_age_group() is not None and answers.get("recommend_for") == "Self")
+                    is_auto_allergy = (q["field"] == "allergic_ingredients" and answers.get("has_allergies") == "No")
+                    
+                    if is_auto_age or is_auto_allergy:
+                        state["index"] -= 1
+                    else:
+                        break
+                
+                selections.clear()
+                q = questions[state["index"]]
+                if q.get("multi"):
+                    val = answers.get(q["field"], "")
+                    if val:
+                        for s in val.split(","):
+                            selections.add(s)
+                _render()
 
         def _handle_click(event):
             for key, rect in state.get("hitboxes", {}).items():
@@ -1987,8 +2591,26 @@ class RecommendationDesktopApp(tk.Tk):
                 if key == "dashboard":
                     self._build_dashboard_page()
                     return
+                if key == "sidebar_skin":
+                    self._open_skin_form()
+                    return
+                if key == "sidebar_hair":
+                    self._open_hair_form()
+                    return
+                if key == "history":
+                    self._show_history_reports()
+                    return
+                if key == "profile":
+                    self._show_profile_page()
+                    return
+                if key == "settings":
+                    self._show_settings_page()
+                    return
                 if key == "logout":
-                    self._build_login_page()
+                    self._confirm_logout()
+                    return
+                if key == "back":
+                    _prev_question()
                     return
                 if key == "next_multi":
                     if not selections:
@@ -2027,42 +2649,38 @@ class RecommendationDesktopApp(tk.Tk):
 
         canvas.bind("<Button-1>", _handle_click)
 
-        def _draw_bg(w, h):
+        def _draw_bg(w, h, sidebar_w):
             if Image is None or ImageTk is None or not reference_path.exists():
-                canvas.create_rectangle(0, 0, w, h, fill="#050505", outline="")
+                canvas.create_rectangle(sidebar_w, 0, w, h, fill="#050505", outline="")
                 return
             try:
                 bg_image = Image.open(reference_path).convert("RGB")
-                resample = Image.Resampling.LANCZOS if hasattr(Image, "Resampling") else Image.LANCZOS
-                bg_image.thumbnail((max(w, 1), max(h, 1)), resample)
-                bg_canvas = Image.new("RGB", (max(w, 1), max(h, 1)), "#050505")
-                offset = ((max(w, 1) - bg_image.width) // 2, (max(h, 1) - bg_image.height) // 2)
-                bg_canvas.paste(bg_image, offset)
-                photo = ImageTk.PhotoImage(bg_canvas)
+                # Crop content part
+                content_img = bg_image.crop((315, 0, 1536, 1024))
+                content_img.thumbnail((max(w - sidebar_w, 1), max(h, 1)), Image.Resampling.LANCZOS)
+                
+                photo = ImageTk.PhotoImage(content_img)
                 canvas.bg_photo = photo
-                canvas.create_image(0, 0, image=photo, anchor="nw")
+                canvas.create_image(sidebar_w, 0, image=photo, anchor="nw")
             except Exception:
-                canvas.create_rectangle(0, 0, w, h, fill="#050505", outline="")
+                canvas.create_rectangle(sidebar_w, 0, w, h, fill="#050505", outline="")
 
         def _draw_text(w, h, x, y, text, size=16, family="Segoe UI", fill="#ffffff", anchor="nw", weight=None):
             extra = (weight,) if weight else ()
             canvas.create_text(*_pt(w, h, x, y), text=text, fill=fill, anchor=anchor, font=_font(w, h, family, size, *extra), justify="left")
-
-        def _draw_round_rect(x1, y1, x2, y2, radius, **kwargs):
-            points = [
-                x1 + radius, y1, x2 - radius, y1, x2, y1, x2, y1 + radius,
-                x2, y2 - radius, x2, y2, x2 - radius, y2, x1 + radius, y2,
-                x1, y2, x1, y2 - radius, x1, y1 + radius, x1, y1,
-            ]
-            return canvas.create_polygon(points, smooth=True, **kwargs)
 
         def _render(event=None):
             _clean_entry()
             canvas.delete("all")
             w = canvas.winfo_width() or 1200
             h = canvas.winfo_height() or 800
-            _draw_bg(w, h)
-            state["hitboxes"] = {}
+            
+            # Draw Sidebar
+            sidebar_hitboxes = self._draw_sidebar(canvas, w, h, active_tab="sidebar_skin" if kind=="skin" else "sidebar_hair")
+            state["hitboxes"] = sidebar_hitboxes
+            sidebar_w = sidebar_hitboxes["dashboard"][2]
+            
+            _draw_bg(w, h, sidebar_w)
 
             title = "Skin Analysis Chatbot" if kind == "skin" else "Hair Analysis Chatbot"
             subtitle = "Let's understand your skin better" if kind == "skin" else "Let's understand your hair better"
@@ -2071,8 +2689,15 @@ class RecommendationDesktopApp(tk.Tk):
             total = len(questions)
             percent = int((step - 1) / total * 100)
 
-            # Dynamic masks over the reference sample text.
-            for r in [(350, 25, 1130, 120), (350, 145, 1120, 190), (450, 205, 1020, 360), (350, 380, 1225, 900), (1280, 25, 1490, 90), (1240, 105, 1445, 165)]:
+            # Shift dynamic masks for sidebar
+            offset_x = 0
+            # Dynamic masks to cover all sample UI elements from the reference image.
+            for r in [
+                (315, 0, 1536, 380),      # Top area (Header, Greeting, Progress)
+                (315, 380, 500, 1024),    # Left area (History)
+                (1225, 380, 1536, 1024),  # Right area
+                (350, 960, 1225, 1024)    # Bottom area (Updated for larger card)
+            ]:
                 canvas.create_rectangle(*_rect(w, h, r), fill="#050505", outline="#050505")
 
             _draw_text(w, h, 355, 38, title, size=34, family="Georgia", weight="bold")
@@ -2080,32 +2705,35 @@ class RecommendationDesktopApp(tk.Tk):
             _draw_text(w, h, 355, 164, f"Step {step} of {total}", size=14, fill="#fff2c6")
             _draw_text(w, h, 975, 164, f"{percent}% Completed", size=14, fill="#fff2c6")
             px1, py1, px2, py2 = _rect(w, h, (485, 166, 960, 178))
-            _draw_round_rect(px1, py1, px2, py2, 8, fill="#211d12", outline="#3f3315")
+            self._draw_round_rect(canvas, px1, py1, px2, py2, 8, fill="#211d12", outline="#3f3315")
             fill_x = px1 + (px2 - px1) * max(0.04, (step - 1) / total)
-            _draw_round_rect(px1, py1, fill_x, py2, 8, fill="#f1c34e", outline="#f1c34e")
+            self._draw_round_rect(canvas, px1, py1, fill_x, py2, 8, fill="#f1c34e", outline="#f1c34e")
 
             display_name = self._get_display_name().split()[0]
             _draw_text(w, h, 1260, 32, f"Hello, {display_name}!", size=19, family="Georgia", weight="bold")
-            _draw_text(w, h, 1260, 65, "Premium User", size=13, fill="#f1c34e")
             _draw_text(w, h, 1265, 128, datetime.now().strftime("%b %d, %Y"), size=17, family="Georgia", fill="#fff2c6")
 
             _draw_text(w, h, 475, 228, f"Hi! I'm your {title.replace(' Chatbot', '')} Assistant.", size=18)
             _draw_text(w, h, 475, 266, "I'll ask one question at a time and prepare your final result.", size=16)
             _draw_text(w, h, 475, 312, "Choose the best answer below.", size=16, fill="#fff2c6")
 
-            card = _rect(w, h, (350, 385, 1225, 875))
-            _draw_round_rect(*card, 22, fill="#070707", outline="#7b5d21")
+            card = _rect(w, h, (350, 385, 1225, 960))
+            self._draw_round_rect(canvas, *card, 22, fill="#070707", outline="#7b5d21")
             _draw_text(w, h, 375, 410, f"{step}. {q['label']}", size=23, family="Georgia", weight="bold")
 
             if q.get("text"):
                 ex1, ey1, ex2, ey2 = _rect(w, h, (385, 510, 1105, 565))
-                _draw_round_rect(ex1, ey1, ex2, ey2, 14, fill="#101010", outline="#6f551e")
+                self._draw_round_rect(canvas, ex1, ey1, ex2, ey2, 14, fill="#101010", outline="#6f551e")
                 entry = tk.Entry(self, bg="#101010", fg="#f5f0e8", insertbackground="#f1c34e", relief="flat", font=("Georgia", max(11, int(16 * _scale(w, h)[0]))))
-                entry.insert(0, q.get("placeholder", "Type your answer"))
+                curr_val = answers.get(q["field"], "")
+                if curr_val and curr_val != "None":
+                    entry.insert(0, curr_val)
+                else:
+                    entry.insert(0, q.get("placeholder", "Type your answer"))
                 state["entry"] = entry
                 canvas.create_window(ex1 + 18, (ey1 + ey2) / 2, window=entry, width=max(180, ex2 - ex1 - 36), height=max(28, ey2 - ey1 - 12), anchor="w")
                 sx1, sy1, sx2, sy2 = _rect(w, h, (1125, 510, 1200, 565))
-                _draw_round_rect(sx1, sy1, sx2, sy2, 18, fill="#b88620", outline="#f1c34e")
+                self._draw_round_rect(canvas, sx1, sy1, sx2, sy2, 18, fill="#b88620", outline="#f1c34e")
                 _draw_text(w, h, 1162, 526, "Send", size=13, anchor="center", weight="bold")
                 state["hitboxes"]["send_text"] = (sx1, sy1, sx2, sy2)
                 entry.bind("<Return>", lambda e: _submit_text())
@@ -2124,10 +2752,11 @@ class RecommendationDesktopApp(tk.Tk):
                     x1, y1 = start_x + col * (card_w + gap_x), start_y + row * (card_h + gap_y)
                     x2, y2 = x1 + card_w, y1 + card_h
                     rx1, ry1, rx2, ry2 = _rect(w, h, (x1, y1, x2, y2))
-                    selected = option in selections
+                    ans_val = answers.get(q["field"], "")
+                    selected = option in selections or option == ans_val
                     fill = "#181206" if selected else "#0d0d0d"
                     outline = "#f1c34e" if selected else "#3f3729"
-                    _draw_round_rect(rx1, ry1, rx2, ry2, 16, fill=fill, outline=outline)
+                    self._draw_round_rect(canvas, rx1, ry1, rx2, ry2, 16, fill=fill, outline=outline)
                     label_width = int(card_w * _scale(w, h)[0] * 0.82)
                     canvas.create_text(
                         *_pt(w, h, x1 + card_w / 2, y1 + 42),
@@ -2142,25 +2771,36 @@ class RecommendationDesktopApp(tk.Tk):
                     state["hitboxes"][f"option:{option}"] = (rx1, ry1, rx2, ry2)
 
                 if q.get("multi"):
-                    nx1, ny1, nx2, ny2 = _rect(w, h, (980, 800, 1190, 850))
-                    _draw_round_rect(nx1, ny1, nx2, ny2, 18, fill="#b88620", outline="#f1c34e")
-                    _draw_text(w, h, 1085, 815, "Next", size=16, anchor="center", weight="bold")
+                    nx1, ny1, nx2, ny2 = _rect(w, h, (980, 885, 1190, 935))
+                    self._draw_round_rect(canvas, nx1, ny1, nx2, ny2, 18, fill="#b88620", outline="#f1c34e")
+                    _draw_text(w, h, 1085, 900, "Next", size=16, anchor="center", weight="bold")
                     state["hitboxes"]["next_multi"] = (nx1, ny1, nx2, ny2)
 
-            state["hitboxes"]["dashboard"] = _rect(w, h, (0, 315, 300, 370))
-            state["hitboxes"]["logout"] = _rect(w, h, (20, 670, 205, 730))
+            if state["index"] > 0:
+                bx1, by1, bx2, by2 = _rect(w, h, (385, 885, 595, 935))
+                self._draw_round_rect(canvas, bx1, by1, bx2, by2, 18, fill="#1a1a1a", outline="#f1c34e")
+                _draw_text(w, h, 490, 900, "Back", size=16, anchor="center", weight="bold")
+                state["hitboxes"]["back"] = (bx1, by1, bx2, by2)
 
         canvas.bind("<Configure>", _render)
+        
+        # Initial skip if needed (though recommend_for is usually first)
+        while state["index"] < len(questions) and questions[state["index"]]["field"] in answers:
+            state["index"] += 1
+            
         canvas.after(50, _render)
 
     def _submit_analysis_answers(self, kind, answers):
+        save_to_history = answers.get("recommend_for") == "Self"
+
         if kind == "hair":
             response = self._post_to_backend("/predict_hair", data=answers)
             if not response:
                 self._build_dashboard_page()
                 return
             msg = "Analysis Complete:\n\n" + self._format_recommendations(response.get("recommendations", []))
-            self._record_analysis("hair", answers.get("main_concern") or "Hair Analysis", score=78)
+            if save_to_history:
+                self._record_analysis("hair", answers.get("main_concern") or "Hair Analysis", score=78)
             self._show_results_page("Hair Analysis Result", msg)
             return
 
@@ -2188,7 +2828,8 @@ class RecommendationDesktopApp(tk.Tk):
         label = detected_concern or answers.get("main_concerns") or answers.get("skin_type") or "Skin Analysis"
         confidence = response.get("image_confidence")
         score = int(confidence) if isinstance(confidence, (int, float)) and confidence else 76
-        self._record_analysis("skin", label, score=score)
+        if save_to_history:
+            self._record_analysis("skin", label, score=score)
         self._show_results_page("Skin Analysis Result", msg)
 
     def _post_to_backend(self, endpoint, data, files=None):
@@ -2249,7 +2890,7 @@ class RecommendationDesktopApp(tk.Tk):
 
             lines.extend(
                 [
-                    f"Recommendation {index}  |  Remedy #{item['remedy_code']}",
+                    f"Recommendation {index}",
                     f"Concern: {item.get('main_concern', 'Selected profile')}",
                     f"Ingredients: {item['ingredients']}",
                     f"How to use: {how_to}",
